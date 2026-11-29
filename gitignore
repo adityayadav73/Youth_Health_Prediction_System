@@ -1,0 +1,15 @@
+# Virtual environment aur cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Bada raw data aur zip files (GitHub par 100 MB se badi file nahi ja sakti)
+data/raw/
+*.zip
+
+# Editor / system files
+.vscode/
+.DS_Store
+.env
