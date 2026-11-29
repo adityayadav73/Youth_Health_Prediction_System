@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+{% block title %}Youth Health Prediction System{% endblock %}
+
+{% block head %}
+  <link rel="stylesheet" href="{{ url_for('static', path='css/about.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class="card text-bg-dark">
+       <img src="../static/image/vitaly-garie-Youth.jpg" class="card-img" alt="...">
+       <div class="card-img-overlay">
+            <h5 class="card-title">ABOUT US</h5>
+              <p class="card-text">Predict.Prevent.Personalize</p>
+              <p class="card-text"><small></small></p>
+       </div>
+    </div>
+     <div class="card mb-3" style="width: 100%;">
+       <div class="row g-0">
+            <div class="col-md-8">
+                <div class="card-body">
+                   <h5 class="card-title">Overview</h5>
+                     <p class="card-text">The Youth Health Prediction System is a simple web tool that gives <br> young people a quick view of their stress level. It looks at three everyday habits: <br> how long you spend on screens, how much of that time goes to short-video apps, and how much you sleep..</p>
+                      <p class="card-text"><small class="text-muted"></small></p>
+                </div>
+            </div>
+       </div>
+  </div>
+  <div class="card-group">
+  <div class="card">
+    <div class="card-body">
+      <h5 class="card-title">Our Aim</h5>
+      <p class="card-text">Stress often builds up slowly, and most of us notice it late.  We built this project to help young people spot unhealthy habits early  <br> and make small changes in time.</p>
+      <p class="card-text"><small class="text-muted"></small></p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <h5 class="card-title">Behind the Prediction</h5>
+      <p class="card-text">
+        The result comes from a Random Forest Regressor, a machine learning model <br> trained on a public dataset about digital habits and mental health. <br> It learns how screen time, short-video use and sleep relate to stress, <br> and uses these patterns to estimate your score.
+       On test data, the model's average error  ,<br>is [your MAE] points on the 1 to 10 scale, with an R² score of [your R²].
+    </p>
+      <p class="card-text"><small class="text-muted"></small></p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <h5 class="card-title">How It Works</h5>
+      <p class="card-text">
+      • Share your habits. Enter your daily screen time, <br> short-video time and sleep hours. <br>
+      • See your stress score. Our model estimates your <br> stress level on a scale of 1 to 10.  <br>
+       • Follow simple tips. Get practical suggestions for  <br>sleep, screen breaks and daily routine.
+       </p>
+      <p class="card-text"><small class="text-muted"></small></p>
+    </div>
+  </div>
+</div>
+<div class="card mb-3">
+  <div class="card-body">
+    <h5 class="card-title"> Important Information</h5>
+    <p class="card-text">
+       • This tool is for awareness only. It is not a medical diagnosis. <br>
+       • Results are estimates based on patterns in a public dataset.  <br>
+       • Stress has many causes. Three habits cannot explain everything. <br>
+       If you feel stressed for a long time, please talk to a trusted person, a counsellor or a doctor.
+    </p>
+     <h5 class="card-title">Privacy</h5>
+     <p>
+        Your answers are used only to calculate your result. We do not store them.
+     </p>
+    <p class="card-text"><small class="text-muted"></small></p>
+  </div>
+</div>
+</div>
+{% endblock %}

@@ -1,0 +1,24 @@
+/* Mobile */
+@media (max-width: 600px) {
+  .predict-wrap { padding: 32px 16px 40px; }
+  .predict-intro h1 { font-size: 26px; }
+  .predict-wrap .card { padding: 22px 18px; }
+  .score { font-size: 38px; }
+}
+
+@media (max-width:600px){
+ .wellness-banner{
+    height: auto;
+    max-height: none;
+    min-height: 0;
+  }
+}
+
+@media (max-width:600px){
+  .blog{
+    flex-direction: column;
+}
+  .blog img{
+    width: 100%;
+  }
+}

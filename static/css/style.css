@@ -1,0 +1,54 @@
+.container-fluid{
+    height: 80px;
+   background-color: rgb(16, 53, 16); 
+}
+    
+.logotext p {
+    color: white;
+    text-align: center;
+   line-height: 2.0;
+   margin: 0;
+   font-size: 0.9rem;
+   letter-spacing: 2px;
+    
+}
+.logotext h2{
+    color: white;
+    line-height: 0.9;
+    margin: 0;
+    font-size: 1.8rem;  
+}
+
+.navbar-nav .nav-link{
+    color: white;
+    position: relative;
+    top: -8px;
+    
+}
+
+.navbar-brand img{
+    position: relative;
+    top: -8px;
+}
+.offcanvas.offcanvas-green{
+    background-color: #0a4a23;
+}
+.offcanvas-green .offcanvas-title{
+    color: #fff;
+    font-size: 1.3rem;
+}
+.offcanvas-green .sub {
+    color: #b5e08a;
+    letter-spacing: 1.5px;
+}
+
+.offcanvas-green .nav-link{
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 10px 0;
+    border-radius: 1px soild rgba(255,255,0.15);
+}
+.offcanvas-green.nav-link:hover{
+    color: #b5e08a;
+}
+

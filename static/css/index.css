@@ -1,0 +1,49 @@
+.bgimage{
+    background-color: #fff;
+    background-image: url("../image/bgimage.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.welcome h1{
+    font-family: 'Cinzel',serif;
+    text-align: center;
+    letter-spacing: 1.5px;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    margin-bottom: 16px;
+    padding-top: 40px;
+}
+.welcome p{
+    text-align: center;
+    color: #4a7421;
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+    font-size: clamp(1.1rem, 2.5vw,1.5rem);
+    position: relative;
+    top: -20px;
+}
+
+.btn-predict{
+    display: inline-block;
+    font-family: 'Reboto',sans-serif;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #fff;
+    background-color: #2f9a94;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    position: relative;
+    top: -15px;
+}
+
+.btn-predict:hover{
+    text-align: center;
+    background-color: #247a75;
+    color: #fff;
+}
+
+.welcome{
+    text-align: center;
+}

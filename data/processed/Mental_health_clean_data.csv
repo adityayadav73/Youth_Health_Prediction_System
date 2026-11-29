@@ -1,0 +1,1001 @@
+Person_ID,Age,Gender,Hours_of_Sleep,Stress_Level,Physical_Activity,Work_Hours_per_Day,Mental_Health_Status,Social_Interaction_Freq,Overall_Wellbeing_Score,Diet_Quality,Screen_Time_per_Day,Substance_Use,Has_Close_Friends,Physical_Health_Condition
+1,25,Male,7,7,13,9,Mild Anxiety,Low,3,Excellent,8.8,No,True,No
+2,34,Female,7,4,46,9,Depression,Moderate,5,Fair,5.1,Alcohol,True,Hypertension
+3,31,Female,5,6,34,8,Healthy,Moderate,4,Fair,6.6,Smoking,True,Obesity
+4,29,Female,6,7,30,11,Depression,Moderate,2,Good,7.6,Alcohol,True,No
+5,22,Female,7,5,10,7,Healthy,Moderate,4,Very Good,6.5,Alcohol,True,Obesity
+6,22,Male,7,6,56,6,Healthy,Moderate,3,Good,8.2,Alcohol,True,No
+7,20,Female,7,4,43,10,Healthy,Moderate,5,Very Good,7.6,Smoking,True,No
+8,33,Male,7,5,18,8,Healthy,Low,4,Fair,10.7,Smoking,True,Obesity
+9,29,Male,7,5,50,9,Mild Anxiety,High,5,Fair,3.9,No,True,No
+10,30,Male,8,4,20,10,Moderate Anxiety,Moderate,6,Very Good,6.8,Smoking,True,Hypertension
+11,20,Male,8,5,14,6,Healthy,Moderate,4,Fair,5.2,Alcohol,True,No
+12,35,Male,8,2,14,10,Healthy,Low,9,Good,8.2,No,True,No
+13,32,Female,9,5,0,8,Depression,Low,3,Fair,3.8,Smoking,True,Diabetes
+14,23,Female,5,5,39,8,Depression,Moderate,4,Good,7.7,Alcohol,True,Hypertension
+15,22,Female,6,5,0,8,Healthy,High,7,Very Good,5.7,Smoking,True,No
+16,22,Female,5,5,5,10,Depression,Moderate,3,Good,5.5,No,True,No
+17,24,Male,8,5,0,5,Healthy,High,3,Good,4.1,No,True,No
+18,28,Female,8,6,28,8,Healthy,Moderate,4,Fair,6.1,Alcohol,True,No
+19,26,Male,6,7,26,8,Depression,Moderate,1,Very Good,9.2,No,True,Other Chronic Illness
+20,24,Female,9,4,23,9,Healthy,Low,5,Good,6.9,Alcohol,True,Obesity
+21,29,Male,5,3,9,8,Healthy,High,9,Good,8.3,No,False,No
+22,22,Male,9,3,6,6,Healthy,Low,5,Very Good,10.3,Alcohol,True,No
+23,24,Female,7,5,39,7,Depression,High,3,Fair,7.5,No,True,Obesity
+24,25,Male,5,5,18,8,Depression,High,3,Very Good,5.9,No,True,Hypertension
+25,27,Male,7,4,36,9,Healthy,High,6,Good,7.9,Alcohol,True,Hypertension
+26,32,Female,6,3,12,7,Healthy,Moderate,8,Good,5.9,No,True,Obesity
+27,22,Male,6,5,33,7,Healthy,Moderate,4,Fair,6.0,Alcohol,True,No
+28,27,Female,6,6,56,11,Healthy,Moderate,4,Excellent,4.0,Both,True,No
+29,29,Female,8,7,41,5,Healthy,Low,4,Very Good,8.9,Alcohol,True,Other Chronic Illness
+30,20,Female,7,4,21,11,Severe Anxiety,Moderate,7,Fair,6.2,Smoking,True,Obesity
+31,29,Male,6,5,35,8,Healthy,Low,4,Good,7.4,No,True,No
+32,22,Male,7,4,25,9,Healthy,Moderate,3,Very Good,4.9,No,True,No
+33,20,Male,8,5,30,7,Healthy,Low,4,Good,7.9,Smoking,True,No
+34,34,Female,6,4,23,5,Healthy,Low,5,Very Good,5.5,Alcohol,True,Obesity
+35,35,Male,7,7,26,9,Depression,Moderate,2,Good,6.7,Alcohol,True,No
+36,32,Female,6,2,34,9,Healthy,Moderate,7,Very Good,8.8,Alcohol,True,No
+37,24,Female,6,5,10,9,Healthy,Moderate,6,Good,8.6,Alcohol,True,Other Chronic Illness
+38,21,Male,8,6,9,6,Healthy,Low,5,Fair,7.0,No,True,No
+39,30,Female,6,6,2,9,Healthy,Moderate,3,Good,3.5,Alcohol,False,No
+40,26,Male,7,10,0,9,Healthy,Low,1,Excellent,12.0,Alcohol,True,No
+41,21,Male,8,6,5,8,Healthy,Moderate,4,Good,10.5,Alcohol,True,No
+42,27,Male,5,3,33,9,Healthy,Moderate,7,Good,8.4,Smoking,True,No
+43,20,Male,7,5,12,9,Healthy,Moderate,5,Good,5.5,No,True,Obesity
+44,34,Male,6,2,40,8,Healthy,Moderate,8,Good,6.8,No,True,Obesity
+45,23,Female,9,5,30,6,Healthy,Moderate,7,Very Good,5.9,Smoking,True,No
+46,30,Female,7,4,0,8,Depression,Moderate,4,Very Good,9.5,Alcohol,True,No
+47,24,Female,8,7,43,6,Healthy,Moderate,2,Poor,7.5,Alcohol,True,Hypertension
+48,28,Male,7,4,46,8,Healthy,Moderate,5,Excellent,5.4,No,True,No
+49,28,Male,5,5,10,8,Healthy,Moderate,5,Very Good,6.1,No,True,No
+50,22,Male,7,4,38,6,Healthy,Low,7,Very Good,9.2,Alcohol,True,Obesity
+51,35,Female,9,9,12,8,Moderate Anxiety,Moderate,1,Good,10.2,Alcohol,True,No
+52,32,Male,7,5,31,6,Healthy,Moderate,3,Very Good,10.1,Smoking,True,No
+53,34,Female,8,9,4,9,Mild Anxiety,Moderate,1,Fair,8.5,Both,True,No
+54,33,Female,8,7,0,10,Healthy,Low,3,Good,6.5,Smoking,True,No
+55,29,Male,6,6,22,6,Healthy,Low,2,Very Good,1.0,Alcohol,True,No
+56,34,Male,6,6,27,11,Severe Anxiety,High,3,Fair,7.6,Alcohol,True,No
+57,21,Female,7,6,22,8,Healthy,Moderate,2,Fair,7.0,Alcohol,True,No
+58,22,Male,7,2,6,7,Healthy,Low,7,Very Good,7.3,No,True,Obesity
+59,20,Female,8,5,22,6,Healthy,Moderate,4,Very Good,7.1,No,True,No
+60,24,Male,8,7,35,8,Moderate Anxiety,Moderate,3,Fair,4.3,Alcohol,True,No
+61,25,Male,7,5,29,9,Healthy,High,5,Very Good,8.1,Both,True,Hypertension
+62,24,Female,6,3,33,9,Depression,Low,5,Good,8.3,No,True,Obesity
+63,32,Male,8,5,16,6,Healthy,Low,5,Good,8.4,No,True,No
+64,25,Female,6,9,53,6,Depression,High,1,Very Good,8.9,Both,True,No
+65,24,Male,8,8,6,8,Healthy,Low,2,Good,8.2,No,True,No
+66,28,Female,7,5,39,7,Moderate Anxiety,Low,4,Fair,6.2,Alcohol,True,Obesity
+67,22,Female,8,7,53,7,Healthy,High,2,Fair,6.9,No,True,No
+68,32,Male,5,5,39,7,Depression,Moderate,5,Good,7.2,No,True,No
+69,21,Female,7,2,25,9,Healthy,Low,8,Good,7.2,Both,True,No
+70,35,Male,7,4,19,10,Healthy,Low,7,Very Good,9.0,No,True,No
+71,31,Male,7,9,50,8,Healthy,Low,1,Very Good,8.3,Alcohol,True,No
+72,22,Male,6,5,1,10,Healthy,Low,5,Good,11.2,No,True,No
+73,20,Female,8,5,10,8,Healthy,High,4,Very Good,11.4,No,False,Obesity
+74,32,Female,8,5,22,8,Depression,Moderate,5,Fair,7.2,No,True,Diabetes
+75,30,Male,6,9,54,7,Depression,Moderate,1,Poor,1.0,No,True,No
+76,31,Male,5,9,37,8,Healthy,High,1,Very Good,9.5,No,True,No
+77,31,Female,5,10,10,11,Depression,Moderate,1,Fair,5.9,Alcohol,True,No
+78,21,Male,7,5,23,8,Healthy,Low,5,Fair,5.4,Alcohol,True,No
+79,25,Male,7,6,17,8,Healthy,Moderate,4,Good,6.2,No,True,Obesity
+80,21,Female,7,2,15,8,Mild Anxiety,High,7,Good,6.1,Alcohol,True,Other Chronic Illness
+81,33,Male,6,8,49,6,Mild Anxiety,High,1,Very Good,8.2,Both,True,No
+82,29,Female,7,3,2,10,Depression,Low,8,Fair,3.9,Both,True,No
+83,25,Male,7,6,62,8,Healthy,Moderate,4,Poor,4.8,Alcohol,True,No
+84,20,Female,7,3,46,8,Mild Anxiety,Moderate,6,Fair,7.7,Smoking,True,Obesity
+85,24,Male,9,4,51,8,Healthy,High,4,Good,8.2,No,True,Obesity
+86,24,Male,6,4,20,8,Healthy,Low,5,Good,8.3,Alcohol,True,Obesity
+87,31,Female,8,4,27,6,Healthy,Moderate,7,Good,5.4,Alcohol,True,Obesity
+88,29,Male,7,4,1,8,Depression,High,6,Very Good,5.0,Alcohol,True,No
+89,33,Female,7,4,19,7,Depression,Moderate,5,Very Good,6.0,Alcohol,True,Diabetes
+90,27,Male,8,7,39,9,Severe Anxiety,Moderate,3,Fair,7.5,Alcohol,True,Obesity
+91,21,Female,8,3,55,9,Healthy,Low,6,Good,10.0,Both,True,Hypertension
+92,31,Female,9,6,7,9,Healthy,Low,5,Good,2.9,Smoking,True,No
+93,31,Female,6,8,22,8,Healthy,Moderate,3,Excellent,6.6,Alcohol,True,Obesity
+94,28,Female,5,4,26,8,Healthy,High,5,Excellent,4.3,Alcohol,False,Hypertension
+95,31,Male,8,4,2,6,Healthy,Low,5,Fair,3.7,No,True,Obesity
+96,27,Male,7,5,41,9,Moderate Anxiety,Moderate,2,Very Good,8.9,No,True,Diabetes
+97,28,Female,6,8,15,7,Healthy,Moderate,1,Good,8.1,Alcohol,True,Obesity
+98,26,Female,5,6,26,8,Healthy,Low,2,Poor,7.9,Alcohol,True,Obesity
+99,20,Female,5,4,20,7,Healthy,Moderate,6,Poor,8.8,No,True,Hypertension
+100,21,Male,8,6,14,6,Healthy,Moderate,3,Good,6.0,Smoking,True,Obesity
+101,20,Male,6,3,29,8,Healthy,High,5,Good,6.1,Alcohol,True,No
+102,29,Male,6,7,25,6,Depression,Moderate,2,Poor,11.4,Alcohol,True,No
+103,24,Male,6,6,22,9,Mild Anxiety,Moderate,4,Good,6.5,No,True,No
+104,27,Female,7,5,15,8,Depression,Low,5,Fair,8.5,No,True,Hypertension
+105,34,Female,5,4,36,5,Healthy,High,4,Good,7.0,Smoking,True,Hypertension
+106,23,Female,7,4,63,8,Healthy,Low,5,Fair,3.3,Alcohol,True,Other Chronic Illness
+107,26,Male,5,7,32,5,Healthy,Moderate,1,Fair,2.9,Both,True,No
+108,31,Male,8,8,49,7,Depression,Low,2,Good,5.8,Both,True,No
+109,23,Male,6,4,2,9,Severe Anxiety,High,6,Fair,9.1,Alcohol,True,No
+110,21,Female,7,6,33,6,Healthy,Moderate,3,Good,8.6,No,True,No
+111,24,Female,8,1,8,9,Healthy,Moderate,8,Fair,8.8,Smoking,True,Obesity
+112,22,Male,8,4,0,5,Healthy,Low,5,Good,5.0,Both,True,No
+113,34,Female,7,5,15,7,Mild Anxiety,Moderate,2,Fair,10.2,Alcohol,True,Diabetes
+114,32,Male,6,4,53,9,Depression,Moderate,6,Good,5.1,Alcohol,True,Obesity
+115,29,Male,6,4,49,8,Healthy,Moderate,5,Very Good,7.4,Alcohol,True,No
+116,33,Female,8,4,34,6,Healthy,Low,6,Fair,7.0,Alcohol,True,Obesity
+117,32,Male,9,6,0,8,Healthy,High,2,Good,6.7,Alcohol,True,No
+118,22,Female,8,5,26,7,Healthy,High,4,Fair,9.7,Smoking,True,No
+119,33,Male,7,1,36,9,Healthy,Low,7,Good,5.6,Alcohol,True,Obesity
+120,28,Female,8,1,33,8,Healthy,High,7,Fair,4.3,No,True,Obesity
+121,32,Female,7,4,0,9,Moderate Anxiety,Moderate,4,Good,7.0,No,True,No
+122,33,Female,5,6,12,10,Moderate Anxiety,Moderate,4,Good,6.2,No,True,No
+123,24,Male,7,1,28,8,Healthy,Moderate,8,Very Good,12.0,No,True,No
+124,21,Male,9,5,40,10,Depression,Moderate,5,Good,8.4,Both,True,No
+125,23,Female,6,4,0,8,Healthy,Moderate,5,Good,6.2,No,True,Other Chronic Illness
+126,26,Female,8,8,26,11,Healthy,Moderate,1,Good,4.9,No,True,Hypertension
+127,32,Male,6,5,32,6,Healthy,Moderate,4,Excellent,3.2,No,True,No
+128,33,Male,7,6,46,8,Healthy,Moderate,4,Very Good,4.9,Alcohol,True,Obesity
+129,20,Male,5,6,43,8,Healthy,Moderate,2,Fair,7.2,Alcohol,True,No
+130,27,Female,7,1,41,8,Healthy,Low,9,Very Good,9.9,No,True,No
+131,26,Male,8,7,14,8,Healthy,High,2,Good,9.2,No,True,Other Chronic Illness
+132,23,Male,6,6,0,9,Depression,Moderate,3,Very Good,7.5,No,True,Obesity
+133,21,Female,8,7,22,5,Healthy,Low,3,Very Good,6.4,Alcohol,True,Obesity
+134,25,Male,8,10,50,7,Healthy,Low,1,Fair,7.5,No,True,Hypertension
+135,34,Male,9,1,57,9,Healthy,Moderate,9,Good,6.0,Both,True,Obesity
+136,24,Male,6,9,44,8,Mild Anxiety,High,1,Fair,10.4,Alcohol,False,No
+137,28,Female,7,5,38,11,Healthy,Moderate,5,Fair,6.6,No,True,Hypertension
+138,30,Female,6,6,37,9,Depression,Moderate,1,Fair,6.8,Alcohol,True,Other Chronic Illness
+139,25,Female,9,5,18,11,Healthy,Low,3,Very Good,2.6,No,True,No
+140,35,Female,9,5,27,9,Healthy,Moderate,5,Fair,6.6,Alcohol,True,Obesity
+141,35,Female,7,4,63,7,Healthy,High,7,Poor,8.7,No,True,No
+142,23,Female,8,6,11,6,Healthy,Moderate,3,Very Good,4.9,Alcohol,True,No
+143,27,Female,7,2,62,9,Healthy,Low,7,Fair,5.5,Alcohol,True,Obesity
+144,24,Male,7,7,23,8,Healthy,Moderate,3,Fair,8.6,Both,True,No
+145,24,Male,5,5,56,5,Healthy,Low,5,Fair,4.0,No,True,Diabetes
+146,20,Female,8,3,1,8,Healthy,Moderate,4,Good,9.1,No,True,No
+147,29,Male,6,5,41,11,Healthy,Moderate,4,Good,5.9,Alcohol,True,Other Chronic Illness
+148,27,Male,8,8,15,8,Depression,Moderate,1,Poor,6.2,Both,True,No
+149,20,Female,8,4,1,8,Healthy,Low,6,Excellent,4.8,Both,False,No
+150,24,Male,8,6,34,8,Depression,High,6,Very Good,7.8,No,True,No
+151,34,Male,5,4,50,7,Severe Anxiety,Moderate,5,Good,11.9,No,True,Other Chronic Illness
+152,23,Male,6,7,13,8,Healthy,Moderate,1,Good,8.6,Alcohol,True,Obesity
+153,22,Male,6,7,0,8,Healthy,Moderate,3,Good,5.3,No,True,Obesity
+154,27,Male,7,9,28,6,Healthy,Moderate,2,Good,9.3,No,True,No
+155,35,Female,5,5,28,9,Mild Anxiety,Moderate,5,Fair,6.4,No,True,No
+156,23,Female,9,7,40,8,Mild Anxiety,Moderate,2,Fair,9.7,Alcohol,True,No
+157,30,Female,7,6,48,9,Severe Anxiety,Moderate,4,Very Good,8.6,Both,True,Hypertension
+158,31,Male,6,8,28,10,Depression,Low,2,Fair,1.1,Both,True,No
+159,23,Female,7,4,67,7,Mild Anxiety,High,4,Good,5.0,Alcohol,True,Other Chronic Illness
+160,31,Male,7,7,34,8,Healthy,Moderate,3,Very Good,8.9,Alcohol,True,Obesity
+161,25,Male,7,5,23,8,Healthy,Low,5,Good,7.3,Smoking,True,No
+162,29,Male,7,5,0,10,Depression,Moderate,6,Good,5.0,No,True,No
+163,29,Male,8,6,24,7,Healthy,High,3,Good,5.7,Alcohol,True,Obesity
+164,28,Female,7,6,23,8,Healthy,High,3,Poor,3.2,Alcohol,True,No
+165,21,Female,9,5,49,8,Mild Anxiety,Moderate,6,Very Good,6.8,No,True,No
+166,32,Male,8,6,39,7,Healthy,Low,2,Good,11.4,Alcohol,True,No
+167,24,Female,6,9,6,6,Depression,Moderate,1,Very Good,8.6,No,True,Hypertension
+168,22,Male,9,7,33,8,Mild Anxiety,Low,1,Excellent,11.4,Alcohol,True,Obesity
+169,20,Female,5,7,43,9,Healthy,High,4,Very Good,8.8,No,True,No
+170,29,Female,8,5,60,8,Depression,Low,4,Very Good,9.1,No,True,No
+171,30,Male,7,4,47,8,Healthy,Low,7,Good,10.9,No,True,No
+172,20,Female,8,7,45,8,Healthy,Moderate,3,Good,7.8,Smoking,True,Obesity
+173,27,Male,8,7,31,9,Healthy,Moderate,1,Good,6.6,Alcohol,True,No
+174,23,Female,8,8,37,7,Healthy,Moderate,3,Good,9.1,Alcohol,True,No
+175,29,Male,8,4,54,10,Healthy,Moderate,7,Very Good,9.9,Alcohol,True,Other Chronic Illness
+176,22,Male,6,5,3,7,Healthy,Low,5,Fair,6.0,Alcohol,False,Other Chronic Illness
+177,30,Female,5,2,23,8,Healthy,Low,7,Very Good,5.6,No,True,Other Chronic Illness
+178,25,Female,7,5,14,6,Healthy,Moderate,4,Very Good,7.3,Alcohol,True,Obesity
+179,34,Male,6,7,37,6,Severe Anxiety,Low,3,Excellent,8.7,No,True,No
+180,22,Female,8,5,54,8,Depression,Moderate,4,Very Good,8.6,No,True,No
+181,25,Female,6,7,18,7,Healthy,Moderate,4,Fair,4.2,Alcohol,True,No
+182,21,Male,9,5,0,9,Healthy,Moderate,5,Fair,10.8,No,True,No
+183,34,Male,7,6,21,5,Healthy,High,1,Fair,5.7,No,True,Other Chronic Illness
+184,33,Female,8,3,48,8,Healthy,High,7,Fair,6.5,Alcohol,True,Obesity
+185,23,Male,6,6,40,8,Severe Anxiety,High,3,Good,5.2,Alcohol,True,Obesity
+186,30,Male,8,1,38,5,Mild Anxiety,Low,8,Very Good,12.0,Alcohol,True,No
+187,32,Male,9,5,24,6,Healthy,Low,4,Very Good,7.5,Alcohol,True,Obesity
+188,28,Female,7,2,4,8,Healthy,Moderate,8,Good,5.3,Alcohol,True,Obesity
+189,28,Female,7,8,40,8,Healthy,High,3,Poor,8.7,Alcohol,False,No
+190,23,Male,8,7,13,8,Mild Anxiety,High,3,Fair,8.5,No,True,Obesity
+191,21,Female,6,6,73,8,Healthy,High,3,Fair,6.6,No,True,No
+192,33,Male,7,9,41,8,Depression,Low,1,Good,8.7,Alcohol,True,No
+193,34,Female,7,4,18,5,Severe Anxiety,High,6,Good,5.3,No,True,Obesity
+194,29,Male,6,9,17,8,Healthy,Moderate,1,Poor,6.0,Both,True,Obesity
+195,25,Male,7,7,28,11,Healthy,Low,3,Good,3.0,Smoking,True,No
+196,25,Female,5,5,25,8,Depression,Moderate,5,Fair,4.4,No,True,No
+197,31,Male,5,8,52,8,Healthy,Low,3,Good,10.6,No,True,Other Chronic Illness
+198,33,Female,6,3,33,8,Healthy,Moderate,8,Good,10.3,No,True,Obesity
+199,33,Female,9,4,15,9,Healthy,Moderate,5,Good,7.1,No,True,Obesity
+200,32,Male,7,4,67,9,Depression,Moderate,6,Good,10.3,No,True,No
+201,29,Male,9,4,30,8,Mild Anxiety,Moderate,5,Excellent,6.7,Alcohol,True,No
+202,21,Female,7,3,45,11,Mild Anxiety,High,7,Fair,6.5,Smoking,True,No
+203,22,Male,6,8,17,6,Depression,Moderate,1,Good,7.1,Alcohol,True,No
+204,33,Male,7,5,37,5,Depression,Moderate,3,Very Good,6.8,No,True,No
+205,29,Male,7,6,36,9,Depression,High,4,Good,6.6,Alcohol,True,No
+206,20,Male,5,4,0,9,Healthy,High,3,Excellent,9.3,Alcohol,True,Hypertension
+207,21,Male,7,2,70,6,Healthy,Low,6,Good,7.3,Smoking,True,No
+208,30,Female,6,6,55,7,Moderate Anxiety,Moderate,3,Good,8.4,Smoking,True,Obesity
+209,20,Female,7,2,22,5,Moderate Anxiety,Low,8,Fair,9.1,Both,True,No
+210,22,Male,8,5,7,7,Healthy,Low,4,Good,7.8,Alcohol,True,No
+211,28,Male,6,3,36,9,Healthy,Moderate,5,Fair,5.1,Alcohol,True,No
+212,30,Male,5,9,31,8,Severe Anxiety,High,1,Fair,4.3,No,True,No
+213,30,Female,8,7,37,8,Moderate Anxiety,Low,3,Good,7.3,Alcohol,True,No
+214,23,Male,7,6,33,8,Healthy,High,4,Good,6.7,No,True,Other Chronic Illness
+215,31,Female,5,8,40,5,Healthy,High,1,Fair,7.2,Alcohol,True,Obesity
+216,23,Female,9,4,58,7,Healthy,High,7,Good,7.0,Alcohol,True,No
+217,24,Female,5,7,41,8,Healthy,Low,3,Good,12.0,No,True,No
+218,31,Male,8,6,9,11,Healthy,High,3,Fair,4.3,No,False,Hypertension
+219,30,Female,9,6,57,9,Healthy,Moderate,3,Good,3.0,No,True,Obesity
+220,33,Male,6,8,62,5,Healthy,Moderate,1,Very Good,7.7,No,True,No
+221,30,Female,6,7,93,10,Healthy,Low,2,Good,6.2,No,True,Hypertension
+222,28,Male,6,6,7,9,Mild Anxiety,Low,5,Good,7.6,No,True,Obesity
+223,21,Female,6,2,34,9,Depression,Moderate,8,Good,8.2,No,True,Obesity
+224,25,Male,5,4,0,8,Healthy,Moderate,7,Good,9.6,No,True,Obesity
+225,24,Female,8,5,41,8,Healthy,Low,4,Excellent,4.0,Both,True,Obesity
+226,23,Male,5,6,19,8,Depression,Low,5,Good,5.9,No,True,Obesity
+227,35,Male,7,3,68,6,Healthy,Moderate,6,Fair,7.9,No,True,No
+228,26,Male,9,10,14,7,Depression,Low,1,Good,8.5,Alcohol,False,Hypertension
+229,33,Male,8,9,0,7,Depression,High,1,Very Good,11.4,Smoking,True,Obesity
+230,29,Female,7,7,20,8,Healthy,Low,3,Fair,8.9,Alcohol,True,Obesity
+231,32,Female,6,6,0,9,Depression,Low,5,Excellent,6.9,No,True,Other Chronic Illness
+232,27,Male,7,5,45,8,Healthy,Moderate,4,Excellent,5.2,Alcohol,True,No
+233,28,Female,7,4,0,6,Healthy,Moderate,6,Fair,5.9,Alcohol,True,No
+234,27,Male,7,6,30,11,Mild Anxiety,Moderate,5,Excellent,5.8,Alcohol,True,No
+235,22,Male,6,6,0,10,Healthy,Moderate,3,Good,8.3,Alcohol,True,No
+236,31,Female,8,3,23,9,Depression,High,5,Very Good,7.5,Smoking,True,No
+237,24,Male,7,6,62,11,Healthy,Moderate,6,Good,4.4,Smoking,True,Obesity
+238,20,Male,6,5,37,8,Healthy,Low,4,Good,6.1,Alcohol,False,No
+239,30,Female,7,2,12,11,Healthy,Moderate,8,Good,8.8,Alcohol,True,Obesity
+240,22,Male,7,4,29,6,Mild Anxiety,High,7,Very Good,7.7,Alcohol,True,Obesity
+241,34,Male,8,5,30,8,Healthy,Moderate,4,Poor,8.1,Smoking,True,No
+242,34,Male,8,9,39,7,Healthy,Low,1,Good,7.8,No,True,No
+243,34,Male,8,7,2,7,Depression,Moderate,3,Fair,10.3,Both,True,Diabetes
+244,25,Female,5,3,41,6,Healthy,Moderate,5,Good,7.5,No,False,Obesity
+245,20,Female,7,6,0,8,Depression,Moderate,3,Good,6.2,Alcohol,True,Obesity
+246,34,Female,7,2,17,9,Healthy,Low,8,Good,5.2,Smoking,False,Obesity
+247,26,Male,5,8,20,8,Moderate Anxiety,Low,1,Good,7.5,No,True,Other Chronic Illness
+248,35,Male,6,5,42,6,Mild Anxiety,Moderate,3,Fair,2.1,Alcohol,True,Hypertension
+249,35,Female,8,5,30,9,Healthy,Low,6,Fair,6.6,No,True,Obesity
+250,33,Male,6,8,1,8,Healthy,Moderate,2,Poor,6.6,Alcohol,True,Obesity
+251,24,Male,7,3,10,8,Depression,Moderate,8,Good,4.3,No,True,Obesity
+252,25,Male,6,3,33,8,Healthy,Low,6,Excellent,5.1,Alcohol,True,No
+253,33,Male,5,4,28,7,Depression,High,5,Fair,8.6,Alcohol,True,Other Chronic Illness
+254,24,Female,6,8,18,8,Healthy,High,2,Excellent,7.5,Both,True,No
+255,22,Female,9,2,20,10,Healthy,Moderate,7,Very Good,7.2,Both,True,Obesity
+256,28,Female,8,1,43,7,Healthy,Low,7,Good,7.6,No,True,No
+257,34,Male,9,5,19,8,Depression,Low,6,Good,7.2,Alcohol,True,No
+258,30,Female,7,7,28,10,Healthy,Moderate,2,Very Good,9.5,No,True,No
+259,28,Female,5,8,73,9,Depression,Low,1,Fair,7.2,No,True,No
+260,21,Male,7,5,1,6,Depression,High,6,Good,4.1,No,True,No
+261,29,Male,7,5,0,6,Healthy,Low,4,Good,10.3,Both,True,Obesity
+262,35,Female,8,8,45,5,Healthy,Moderate,1,Good,7.7,Both,True,No
+263,22,Female,5,2,16,8,Moderate Anxiety,Moderate,6,Very Good,5.8,No,True,No
+264,28,Female,7,5,23,8,Healthy,Moderate,6,Fair,4.5,No,True,No
+265,33,Female,6,6,14,6,Severe Anxiety,Low,2,Good,7.8,No,True,Hypertension
+266,31,Male,6,6,24,11,Healthy,Moderate,4,Good,6.8,Alcohol,True,No
+267,30,Female,8,4,61,8,Healthy,Low,6,Good,10.1,Alcohol,True,No
+268,30,Female,7,6,46,7,Severe Anxiety,High,4,Good,6.3,No,False,No
+269,25,Male,7,1,47,8,Healthy,Low,8,Good,5.3,Alcohol,True,Obesity
+270,24,Female,7,4,1,8,Healthy,High,4,Very Good,8.8,No,True,No
+271,32,Male,7,6,6,6,Healthy,High,3,Good,8.9,Both,True,No
+272,32,Male,8,4,0,7,Healthy,Low,6,Very Good,7.3,Alcohol,True,No
+273,33,Male,8,6,13,9,Healthy,Moderate,3,Good,8.4,Alcohol,True,Other Chronic Illness
+274,34,Female,9,6,49,8,Depression,Low,4,Fair,6.9,Alcohol,True,No
+275,27,Female,8,5,40,8,Healthy,High,5,Fair,7.5,Smoking,False,Hypertension
+276,27,Male,6,6,25,8,Healthy,Moderate,4,Poor,9.3,No,True,No
+277,32,Female,8,4,29,5,Mild Anxiety,Moderate,4,Good,8.3,No,True,No
+278,30,Female,7,5,16,7,Healthy,Moderate,7,Good,6.7,Both,True,No
+279,30,Male,6,7,34,8,Healthy,Low,3,Very Good,9.7,No,True,No
+280,32,Male,8,6,45,7,Depression,High,3,Very Good,2.3,No,True,No
+281,33,Female,5,4,0,5,Moderate Anxiety,Low,7,Poor,11.1,Alcohol,True,No
+282,25,Male,8,6,35,9,Healthy,Moderate,6,Fair,3.6,Smoking,True,No
+283,25,Female,7,7,48,11,Mild Anxiety,Moderate,1,Fair,5.7,Alcohol,True,Obesity
+284,21,Female,7,1,21,9,Healthy,High,8,Good,6.9,Both,True,Other Chronic Illness
+285,28,Female,8,8,44,10,Healthy,Low,1,Fair,6.7,Alcohol,True,No
+286,20,Female,8,5,86,7,Healthy,Moderate,5,Fair,9.0,No,True,Diabetes
+287,27,Male,7,6,27,11,Healthy,Moderate,4,Excellent,4.9,Alcohol,True,Other Chronic Illness
+288,28,Male,7,8,37,7,Healthy,Moderate,1,Very Good,7.5,Alcohol,True,Obesity
+289,24,Male,5,3,15,11,Healthy,Low,6,Fair,5.8,No,True,No
+290,29,Male,7,4,33,11,Healthy,Low,3,Good,7.6,No,True,Obesity
+291,20,Female,6,5,39,9,Depression,Low,5,Good,6.9,No,True,No
+292,20,Female,8,4,33,11,Healthy,Moderate,7,Very Good,7.2,Alcohol,True,Hypertension
+293,32,Male,7,9,9,8,Healthy,Low,1,Good,5.9,Smoking,True,No
+294,25,Female,8,4,34,7,Healthy,Moderate,6,Fair,6.0,Alcohol,True,No
+295,21,Female,5,4,59,8,Healthy,Low,4,Very Good,7.6,Both,True,No
+296,28,Female,5,6,38,8,Mild Anxiety,High,4,Good,8.9,No,True,No
+297,31,Male,8,3,49,6,Healthy,High,6,Fair,5.8,Both,False,Obesity
+298,23,Male,5,5,25,8,Healthy,Moderate,4,Good,5.3,Smoking,True,No
+299,29,Male,5,6,44,11,Healthy,Moderate,3,Good,8.2,No,True,Hypertension
+300,21,Female,5,5,35,7,Moderate Anxiety,Low,4,Good,6.9,Both,True,No
+301,20,Male,9,5,10,9,Healthy,Low,5,Fair,8.7,No,True,No
+302,28,Male,8,4,36,10,Healthy,Low,4,Good,5.2,Smoking,True,Hypertension
+303,28,Male,7,2,10,10,Healthy,Moderate,7,Poor,3.4,Smoking,True,Other Chronic Illness
+304,29,Male,6,6,17,11,Healthy,Moderate,3,Very Good,5.9,Alcohol,True,No
+305,31,Male,7,9,33,8,Healthy,High,1,Fair,5.5,Alcohol,True,No
+306,35,Male,8,6,35,11,Mild Anxiety,Moderate,5,Poor,6.8,No,True,Obesity
+307,27,Female,8,6,6,9,Mild Anxiety,Moderate,3,Good,5.7,Alcohol,True,No
+308,24,Female,6,7,51,7,Depression,Moderate,2,Very Good,8.5,Alcohol,True,Obesity
+309,32,Male,6,3,41,8,Healthy,Moderate,6,Very Good,6.4,Alcohol,True,Hypertension
+310,24,Male,5,9,15,9,Healthy,Low,2,Good,7.3,Alcohol,True,No
+311,26,Female,8,6,0,7,Healthy,Moderate,4,Fair,7.3,Both,True,No
+312,21,Female,8,9,27,8,Depression,Moderate,1,Very Good,7.4,No,False,No
+313,20,Male,6,4,21,8,Healthy,Moderate,7,Good,7.0,Smoking,True,No
+314,35,Male,5,9,32,7,Mild Anxiety,High,1,Fair,8.0,Both,True,Obesity
+315,32,Male,5,7,22,8,Healthy,Moderate,3,Very Good,5.4,Alcohol,True,Obesity
+316,30,Male,9,7,0,9,Healthy,Low,2,Fair,9.8,No,True,Obesity
+317,26,Female,6,6,22,8,Healthy,Moderate,3,Excellent,6.5,No,True,Obesity
+318,22,Male,8,5,23,5,Healthy,Moderate,5,Very Good,4.4,No,True,No
+319,22,Male,7,8,42,5,Depression,Low,1,Good,7.4,Alcohol,True,Diabetes
+320,23,Male,7,6,16,8,Depression,Moderate,5,Excellent,5.3,Alcohol,True,No
+321,28,Male,6,2,63,10,Healthy,High,6,Very Good,8.3,Both,True,Obesity
+322,31,Female,6,3,0,7,Healthy,High,8,Fair,11.4,Alcohol,True,No
+323,30,Female,7,5,56,8,Depression,Low,4,Good,5.4,No,True,Obesity
+324,24,Female,8,6,25,7,Mild Anxiety,High,4,Fair,7.7,Alcohol,True,Obesity
+325,35,Male,8,5,47,8,Healthy,Moderate,5,Good,3.5,Smoking,False,No
+326,31,Male,7,8,31,9,Healthy,Moderate,1,Very Good,7.9,Both,True,No
+327,28,Female,5,2,52,9,Healthy,Moderate,8,Good,5.2,Smoking,True,Hypertension
+328,29,Male,9,6,22,6,Healthy,High,1,Good,5.8,Alcohol,True,No
+329,26,Male,8,2,8,8,Healthy,Moderate,7,Good,4.8,Alcohol,True,Obesity
+330,23,Female,6,7,58,5,Healthy,Moderate,2,Very Good,8.5,Smoking,True,Other Chronic Illness
+331,25,Female,9,5,27,8,Healthy,Moderate,3,Poor,9.0,Alcohol,True,No
+332,31,Female,7,6,34,8,Healthy,Moderate,3,Good,7.0,No,True,No
+333,20,Female,7,4,54,6,Healthy,Low,6,Fair,5.3,No,True,Obesity
+334,21,Male,8,8,9,7,Depression,High,2,Good,10.2,No,True,No
+335,20,Male,8,8,41,8,Mild Anxiety,Moderate,2,Fair,5.5,Alcohol,True,No
+336,20,Female,8,7,18,10,Healthy,Moderate,2,Good,2.7,No,True,Obesity
+337,33,Male,6,5,27,11,Depression,Low,5,Fair,7.9,No,True,Obesity
+338,30,Female,6,7,31,5,Depression,Moderate,3,Fair,4.8,No,True,No
+339,27,Female,9,4,0,9,Healthy,Low,6,Excellent,9.0,Alcohol,False,No
+340,21,Male,6,7,14,8,Healthy,Low,3,Poor,6.2,Alcohol,True,Obesity
+341,27,Female,7,9,57,8,Moderate Anxiety,Moderate,1,Good,8.2,Alcohol,True,Obesity
+342,27,Male,7,8,47,9,Depression,Moderate,1,Poor,9.8,No,True,Obesity
+343,22,Male,7,4,28,10,Depression,Moderate,5,Good,4.6,No,True,No
+344,26,Male,7,6,34,11,Depression,Low,3,Good,5.9,Alcohol,False,Obesity
+345,26,Male,9,3,24,8,Healthy,Moderate,6,Good,6.8,No,True,Hypertension
+346,29,Female,6,7,57,8,Healthy,Low,3,Fair,10.1,No,True,Obesity
+347,29,Male,6,6,25,9,Healthy,High,4,Good,5.7,No,True,Hypertension
+348,20,Female,6,2,34,7,Healthy,Moderate,7,Good,5.8,Smoking,True,No
+349,25,Female,8,3,52,8,Healthy,Moderate,7,Very Good,8.0,Alcohol,True,Other Chronic Illness
+350,29,Female,8,5,14,8,Mild Anxiety,Moderate,5,Good,5.8,No,True,No
+351,27,Female,6,5,61,8,Healthy,Low,4,Good,7.3,No,True,No
+352,33,Male,8,3,0,7,Moderate Anxiety,High,6,Fair,3.9,Both,True,Obesity
+353,30,Male,8,6,62,7,Healthy,Low,2,Fair,11.4,Alcohol,True,Diabetes
+354,22,Female,8,6,22,10,Healthy,Moderate,3,Fair,4.3,Alcohol,True,Obesity
+355,20,Female,8,5,25,6,Healthy,Moderate,5,Fair,6.4,Alcohol,True,Hypertension
+356,29,Male,6,4,0,8,Healthy,Low,5,Fair,6.9,Alcohol,True,No
+357,20,Female,8,8,20,7,Moderate Anxiety,High,1,Good,10.8,Alcohol,True,Obesity
+358,29,Male,7,9,9,5,Mild Anxiety,Moderate,1,Good,4.4,Alcohol,True,No
+359,34,Female,8,5,17,5,Depression,Low,5,Excellent,11.0,Alcohol,True,Obesity
+360,28,Male,8,4,27,7,Healthy,Low,4,Fair,8.5,No,True,No
+361,25,Female,8,6,49,10,Healthy,Low,4,Good,7.8,Both,True,Obesity
+362,29,Female,8,5,34,7,Healthy,High,6,Very Good,5.0,Alcohol,False,No
+363,27,Male,6,5,36,11,Healthy,Moderate,3,Good,8.1,No,False,Hypertension
+364,28,Female,7,7,8,8,Depression,Low,2,Fair,5.6,Both,True,Obesity
+365,34,Female,9,2,12,8,Mild Anxiety,Low,9,Fair,9.5,Both,True,No
+366,25,Male,9,8,65,8,Depression,Moderate,1,Poor,5.1,Both,True,Obesity
+367,35,Female,5,6,15,8,Healthy,Moderate,1,Good,6.8,Smoking,True,Obesity
+368,34,Male,6,5,63,9,Depression,Moderate,3,Very Good,5.9,Both,True,Obesity
+369,22,Male,6,5,25,7,Healthy,Moderate,4,Poor,5.0,No,True,Obesity
+370,20,Female,8,5,30,8,Depression,Low,3,Fair,8.5,Smoking,True,No
+371,21,Female,8,2,51,10,Healthy,Moderate,7,Good,8.1,Smoking,True,No
+372,20,Female,6,8,55,10,Healthy,High,2,Very Good,9.4,No,True,No
+373,21,Female,7,6,27,10,Healthy,Low,5,Good,3.4,No,True,No
+374,30,Female,8,6,22,8,Depression,Moderate,3,Good,9.1,Both,False,No
+375,20,Female,8,7,28,9,Healthy,Moderate,4,Good,12.0,No,True,Hypertension
+376,24,Female,7,3,36,8,Healthy,Moderate,8,Fair,6.1,Smoking,True,No
+377,33,Male,7,6,47,8,Depression,Low,5,Good,10.8,No,True,No
+378,20,Female,7,5,30,7,Healthy,High,5,Good,6.5,No,True,No
+379,32,Male,6,7,42,8,Healthy,Moderate,1,Excellent,4.3,Alcohol,True,Obesity
+380,24,Female,7,1,62,7,Healthy,Moderate,9,Fair,6.4,No,True,Hypertension
+381,21,Female,8,5,37,8,Healthy,Moderate,6,Good,9.1,Alcohol,True,No
+382,30,Male,8,4,36,10,Depression,Low,5,Good,5.3,Alcohol,True,Obesity
+383,29,Female,7,6,0,7,Moderate Anxiety,Low,5,Good,5.8,No,True,No
+384,33,Female,8,6,0,6,Healthy,Moderate,4,Poor,8.2,No,True,Other Chronic Illness
+385,31,Male,6,4,37,6,Depression,Low,6,Good,7.0,Alcohol,True,Diabetes
+386,32,Female,7,4,28,10,Healthy,Moderate,7,Very Good,8.2,No,True,No
+387,24,Female,5,5,19,8,Healthy,Moderate,5,Good,7.5,Alcohol,True,Obesity
+388,22,Female,6,4,34,8,Healthy,Moderate,3,Good,8.0,Alcohol,True,Obesity
+389,31,Male,8,7,28,9,Healthy,Moderate,2,Fair,6.1,No,True,No
+390,32,Female,9,5,52,9,Healthy,Moderate,6,Fair,7.5,Alcohol,True,Obesity
+391,35,Female,5,1,31,8,Depression,Low,8,Good,5.1,No,True,No
+392,26,Female,7,5,15,8,Moderate Anxiety,Moderate,4,Very Good,9.6,No,True,No
+393,25,Female,8,3,49,9,Healthy,Moderate,5,Excellent,5.7,No,True,No
+394,32,Male,6,2,25,8,Healthy,Moderate,9,Good,9.3,Smoking,True,No
+395,25,Male,7,3,40,7,Moderate Anxiety,Low,8,Good,6.5,Both,True,No
+396,34,Female,8,6,20,10,Depression,Moderate,3,Very Good,7.4,Smoking,True,Obesity
+397,33,Female,7,8,17,8,Depression,Low,2,Good,6.0,No,True,No
+398,26,Male,6,6,31,7,Healthy,Low,3,Good,5.0,No,True,No
+399,31,Male,7,4,30,8,Severe Anxiety,Low,6,Fair,3.5,Alcohol,True,Hypertension
+400,31,Female,8,6,39,5,Healthy,High,4,Very Good,4.9,Alcohol,True,Obesity
+401,21,Male,7,5,24,6,Healthy,Low,5,Good,6.4,Both,True,Other Chronic Illness
+402,34,Female,5,4,0,9,Healthy,Low,6,Very Good,7.4,No,True,Obesity
+403,27,Male,8,3,21,5,Healthy,Low,9,Very Good,9.0,No,True,Other Chronic Illness
+404,32,Male,5,2,45,8,Healthy,Low,6,Fair,6.1,Alcohol,True,Obesity
+405,24,Male,8,5,24,8,Healthy,Moderate,3,Very Good,5.2,Smoking,True,Other Chronic Illness
+406,33,Male,6,6,25,6,Healthy,Low,3,Very Good,4.1,Smoking,True,Obesity
+407,25,Female,9,5,49,11,Moderate Anxiety,Low,3,Good,8.0,Alcohol,False,No
+408,20,Male,7,5,15,7,Healthy,Moderate,3,Fair,9.8,Both,True,No
+409,34,Male,6,4,0,8,Healthy,Moderate,4,Poor,9.5,Alcohol,True,Obesity
+410,21,Female,6,7,26,8,Healthy,Moderate,2,Good,8.4,Both,False,No
+411,24,Male,6,3,20,7,Depression,Moderate,6,Good,8.3,Both,True,No
+412,34,Male,8,7,10,5,Healthy,Low,3,Good,10.4,Smoking,True,Hypertension
+413,34,Female,9,3,26,9,Healthy,Moderate,6,Fair,7.7,No,True,Obesity
+414,28,Male,7,4,39,11,Healthy,Low,5,Very Good,8.3,No,True,No
+415,29,Female,7,3,29,7,Depression,Moderate,7,Fair,6.4,Alcohol,True,Obesity
+416,26,Female,8,4,36,8,Depression,Moderate,5,Fair,4.3,Alcohol,True,Obesity
+417,24,Female,8,7,66,9,Healthy,Low,2,Good,5.6,Smoking,True,Other Chronic Illness
+418,25,Female,7,7,23,9,Healthy,Moderate,3,Good,7.0,No,True,Obesity
+419,30,Male,7,7,35,8,Depression,High,1,Fair,7.1,No,True,Obesity
+420,31,Female,7,7,19,8,Healthy,High,1,Fair,10.9,Alcohol,True,Hypertension
+421,32,Male,8,3,13,8,Healthy,Moderate,7,Fair,7.2,No,True,No
+422,32,Male,5,5,18,9,Healthy,Moderate,5,Very Good,9.4,No,False,Hypertension
+423,21,Male,7,4,20,9,Healthy,Low,8,Very Good,6.1,Alcohol,True,Obesity
+424,27,Male,7,8,37,7,Healthy,Low,2,Good,6.4,Alcohol,True,Obesity
+425,20,Male,8,3,76,8,Healthy,Moderate,7,Very Good,4.3,No,False,Obesity
+426,28,Male,5,7,15,10,Mild Anxiety,Moderate,2,Very Good,5.5,Smoking,True,No
+427,26,Male,7,7,21,9,Depression,High,3,Fair,8.1,Alcohol,True,Hypertension
+428,33,Male,7,9,28,11,Healthy,Moderate,2,Excellent,7.0,Both,True,No
+429,25,Male,7,5,37,9,Depression,Moderate,2,Very Good,8.9,Alcohol,True,No
+430,21,Male,5,7,35,8,Healthy,Moderate,3,Fair,7.4,No,True,No
+431,22,Female,7,10,55,8,Healthy,High,2,Fair,6.3,No,True,No
+432,31,Female,7,4,0,8,Healthy,Moderate,6,Fair,11.3,No,True,Obesity
+433,29,Female,7,2,0,6,Depression,Moderate,9,Fair,6.8,Alcohol,True,No
+434,21,Male,7,2,20,8,Moderate Anxiety,Moderate,7,Very Good,9.3,No,False,No
+435,21,Female,8,7,51,9,Mild Anxiety,High,2,Good,6.2,Alcohol,True,Other Chronic Illness
+436,30,Female,8,2,0,7,Depression,Low,8,Very Good,8.4,Alcohol,True,No
+437,21,Female,6,5,0,9,Mild Anxiety,High,2,Very Good,8.9,No,False,No
+438,32,Male,8,6,41,8,Depression,Moderate,2,Good,7.4,No,True,No
+439,30,Male,7,6,34,11,Mild Anxiety,Moderate,2,Good,2.3,Alcohol,True,No
+440,21,Male,5,6,8,5,Depression,Moderate,4,Poor,7.0,Both,True,No
+441,21,Male,5,6,10,7,Healthy,Moderate,4,Good,9.5,No,True,No
+442,35,Female,6,8,10,8,Healthy,Low,2,Good,8.1,No,True,Hypertension
+443,25,Female,8,4,32,7,Healthy,High,6,Poor,7.9,Both,True,No
+444,25,Female,8,4,17,9,Healthy,Moderate,5,Poor,3.6,No,True,No
+445,32,Female,8,4,39,9,Healthy,Moderate,7,Very Good,5.6,Both,True,Obesity
+446,34,Male,7,7,0,6,Healthy,Low,3,Good,7.8,No,False,No
+447,35,Male,7,7,12,8,Mild Anxiety,Moderate,3,Fair,7.8,Smoking,True,Obesity
+448,31,Male,6,6,7,8,Healthy,Moderate,3,Good,9.4,No,True,No
+449,25,Female,6,8,24,8,Healthy,Moderate,2,Very Good,6.7,Both,True,No
+450,21,Male,7,3,19,10,Healthy,Moderate,6,Good,7.8,No,True,Obesity
+451,32,Male,5,9,45,9,Depression,Moderate,1,Poor,7.0,Alcohol,False,No
+452,28,Female,6,9,0,8,Healthy,High,1,Excellent,5.0,No,True,No
+453,26,Female,7,7,30,9,Healthy,Moderate,1,Good,2.5,No,False,Obesity
+454,34,Male,8,9,41,8,Mild Anxiety,High,1,Fair,7.9,Alcohol,True,No
+455,21,Male,9,2,67,10,Healthy,Low,7,Good,7.3,Alcohol,True,Obesity
+456,27,Male,9,4,20,8,Healthy,Moderate,5,Very Good,5.8,Both,True,Obesity
+457,20,Male,7,4,36,9,Healthy,Moderate,6,Fair,3.8,Alcohol,False,No
+458,27,Male,7,7,0,10,Healthy,Moderate,2,Fair,8.3,Smoking,False,Hypertension
+459,20,Male,7,3,0,7,Depression,High,6,Fair,6.5,Alcohol,True,Hypertension
+460,21,Female,8,7,46,9,Healthy,Low,4,Excellent,8.1,Both,True,Other Chronic Illness
+461,21,Female,6,8,29,7,Healthy,Low,3,Fair,10.7,Both,True,Obesity
+462,30,Female,7,7,53,8,Healthy,High,4,Good,2.7,No,True,Obesity
+463,31,Male,8,6,2,8,Healthy,Low,3,Very Good,5.6,Smoking,True,No
+464,29,Female,7,4,40,11,Severe Anxiety,Moderate,7,Fair,6.6,Smoking,True,Obesity
+465,35,Male,7,4,67,10,Healthy,Moderate,5,Excellent,9.9,No,False,No
+466,25,Male,7,8,38,9,Healthy,High,1,Excellent,3.7,Alcohol,True,No
+467,24,Female,6,7,35,9,Healthy,Low,1,Very Good,10.9,No,True,Other Chronic Illness
+468,33,Male,7,5,30,8,Healthy,Low,6,Fair,7.3,Smoking,True,No
+469,23,Male,6,5,0,10,Healthy,Moderate,4,Good,6.8,No,True,Other Chronic Illness
+470,35,Female,5,1,57,8,Depression,High,8,Very Good,6.6,No,False,No
+471,20,Female,5,3,17,8,Severe Anxiety,Moderate,6,Excellent,6.1,Alcohol,True,Obesity
+472,35,Female,8,9,40,7,Depression,Moderate,1,Fair,9.1,Alcohol,True,No
+473,20,Male,6,3,0,9,Depression,Moderate,6,Very Good,4.9,Smoking,False,No
+474,33,Female,7,6,6,9,Mild Anxiety,High,2,Good,7.7,Both,True,No
+475,28,Female,6,8,58,8,Healthy,High,2,Fair,6.2,Alcohol,True,Hypertension
+476,35,Male,9,3,23,5,Severe Anxiety,High,5,Good,5.5,No,True,No
+477,21,Female,6,6,59,9,Depression,Low,3,Very Good,12.0,Alcohol,True,Obesity
+478,28,Female,7,7,28,5,Severe Anxiety,Low,1,Good,7.8,Alcohol,True,No
+479,35,Female,8,6,0,9,Healthy,Moderate,2,Good,8.2,Alcohol,True,No
+480,28,Male,8,10,47,11,Healthy,High,1,Excellent,9.3,No,True,No
+481,29,Male,6,2,18,8,Depression,Low,6,Good,4.2,Alcohol,True,No
+482,30,Male,8,8,43,7,Moderate Anxiety,Low,1,Good,10.5,No,True,Obesity
+483,26,Male,7,5,30,9,Depression,Moderate,4,Good,2.0,Alcohol,True,Obesity
+484,29,Female,7,7,0,9,Healthy,Low,2,Good,5.5,Alcohol,True,No
+485,29,Male,6,6,33,8,Healthy,Moderate,5,Good,6.1,Smoking,True,Hypertension
+486,34,Male,5,4,73,11,Healthy,Moderate,7,Excellent,8.2,Alcohol,True,Obesity
+487,20,Female,8,6,39,6,Severe Anxiety,Moderate,3,Good,7.4,No,True,No
+488,24,Female,7,2,28,8,Healthy,Moderate,8,Very Good,6.7,Smoking,True,No
+489,34,Female,7,7,51,9,Healthy,Moderate,3,Fair,7.0,Alcohol,True,Hypertension
+490,33,Male,8,6,34,10,Depression,Moderate,3,Fair,5.0,No,True,No
+491,27,Male,8,7,34,7,Healthy,Moderate,1,Good,4.0,Alcohol,True,No
+492,29,Male,6,8,8,9,Depression,Moderate,1,Poor,8.5,Alcohol,True,No
+493,24,Female,7,6,34,8,Healthy,Moderate,3,Fair,8.4,Smoking,False,Diabetes
+494,22,Female,6,6,50,8,Depression,Low,3,Good,10.2,Alcohol,True,No
+495,27,Male,8,4,13,6,Healthy,Low,6,Poor,5.4,Alcohol,True,No
+496,25,Female,8,4,58,10,Depression,Low,5,Fair,8.4,No,True,No
+497,29,Female,9,8,28,7,Depression,Low,1,Good,6.4,Alcohol,True,No
+498,21,Female,5,8,12,8,Healthy,Moderate,2,Good,9.4,Both,True,No
+499,35,Male,5,5,49,7,Healthy,High,5,Very Good,9.0,Smoking,False,Obesity
+500,35,Female,6,6,24,10,Healthy,Moderate,2,Good,7.4,No,True,No
+501,30,Female,6,4,45,8,Mild Anxiety,Moderate,6,Good,6.3,No,False,Obesity
+502,28,Male,6,8,24,9,Depression,Moderate,1,Excellent,8.9,No,True,No
+503,24,Male,8,7,28,7,Healthy,Moderate,2,Very Good,8.3,Alcohol,False,Obesity
+504,32,Female,6,9,39,8,Healthy,Moderate,1,Fair,5.6,Alcohol,True,Hypertension
+505,30,Female,6,4,35,8,Healthy,Low,5,Fair,4.3,Alcohol,True,No
+506,22,Male,8,5,0,9,Depression,Low,4,Good,6.4,Alcohol,True,Obesity
+507,34,Male,7,6,7,10,Depression,Moderate,5,Good,10.0,Smoking,True,No
+508,32,Female,8,7,48,5,Healthy,High,2,Very Good,9.3,Alcohol,True,Obesity
+509,34,Female,5,5,27,8,Healthy,Low,7,Very Good,4.8,No,True,No
+510,31,Female,7,4,19,6,Healthy,Low,6,Good,4.7,Alcohol,True,Other Chronic Illness
+511,29,Female,5,7,2,8,Healthy,Moderate,3,Excellent,9.5,Both,True,Obesity
+512,26,Male,5,7,8,7,Healthy,Low,3,Good,4.7,Alcohol,True,Other Chronic Illness
+513,34,Female,8,4,0,8,Healthy,High,8,Fair,8.0,Alcohol,True,Hypertension
+514,33,Female,6,8,27,8,Healthy,Moderate,1,Very Good,5.8,Alcohol,False,No
+515,20,Male,7,8,18,8,Healthy,High,1,Fair,10.2,Both,True,Obesity
+516,20,Female,7,6,10,8,Healthy,Moderate,3,Very Good,5.5,Alcohol,True,Obesity
+517,25,Male,6,6,28,9,Healthy,Moderate,4,Excellent,9.3,No,True,Other Chronic Illness
+518,32,Female,8,7,37,8,Healthy,Moderate,1,Good,7.4,Both,True,No
+519,35,Female,5,4,71,6,Moderate Anxiety,Moderate,6,Good,7.5,Smoking,True,Obesity
+520,22,Male,8,6,0,9,Mild Anxiety,Moderate,5,Good,3.1,No,True,No
+521,29,Male,9,1,53,7,Healthy,Low,9,Good,2.6,Alcohol,True,Hypertension
+522,25,Female,7,7,49,8,Healthy,Moderate,2,Good,6.6,Alcohol,True,No
+523,35,Female,9,2,14,8,Moderate Anxiety,Moderate,7,Good,7.5,No,True,No
+524,33,Female,5,9,34,8,Depression,High,1,Very Good,4.7,Both,True,Obesity
+525,33,Male,7,5,20,6,Healthy,Moderate,4,Good,4.8,Alcohol,False,No
+526,27,Female,6,5,33,8,Healthy,Moderate,6,Fair,8.1,Smoking,True,Diabetes
+527,26,Male,8,4,60,10,Healthy,Low,7,Good,8.1,No,True,Hypertension
+528,24,Male,9,5,42,8,Healthy,Moderate,5,Very Good,6.7,Alcohol,True,No
+529,20,Female,6,8,40,8,Healthy,Moderate,1,Good,8.6,No,True,No
+530,33,Male,8,1,21,8,Healthy,High,10,Good,4.7,Alcohol,False,Hypertension
+531,32,Female,6,8,0,7,Mild Anxiety,High,3,Very Good,6.3,Alcohol,True,No
+532,35,Female,7,6,25,8,Healthy,Low,3,Good,10.3,Alcohol,True,Obesity
+533,35,Female,7,3,54,9,Healthy,High,6,Good,7.1,No,True,Other Chronic Illness
+534,28,Female,9,3,0,6,Healthy,Low,5,Very Good,7.3,No,True,No
+535,31,Female,7,9,8,7,Healthy,Moderate,1,Fair,11.6,No,True,No
+536,34,Male,7,4,32,7,Healthy,Moderate,6,Excellent,4.2,No,True,No
+537,33,Male,5,3,10,8,Healthy,Low,5,Fair,8.6,Alcohol,True,Obesity
+538,23,Female,6,8,14,11,Depression,Moderate,1,Poor,10.3,Alcohol,False,No
+539,26,Female,6,6,21,6,Healthy,Low,2,Very Good,6.4,Alcohol,True,No
+540,21,Male,6,4,2,8,Mild Anxiety,Low,5,Fair,8.7,Alcohol,True,Hypertension
+541,34,Male,8,6,10,7,Depression,Moderate,4,Very Good,5.0,No,True,Other Chronic Illness
+542,29,Male,7,3,44,11,Healthy,Moderate,6,Very Good,5.6,No,True,No
+543,23,Male,7,8,3,6,Healthy,High,1,Very Good,7.8,No,True,No
+544,30,Female,5,8,0,8,Healthy,Moderate,1,Excellent,8.6,Smoking,True,Other Chronic Illness
+545,29,Female,8,7,17,9,Depression,Moderate,3,Fair,9.2,Alcohol,True,Obesity
+546,25,Male,8,6,44,9,Depression,Moderate,3,Very Good,10.1,No,False,Obesity
+547,21,Female,5,9,26,8,Moderate Anxiety,Low,1,Fair,6.9,No,True,Hypertension
+548,30,Male,8,5,20,8,Healthy,Low,4,Good,9.4,Smoking,True,Other Chronic Illness
+549,28,Female,7,3,30,8,Mild Anxiety,Moderate,7,Very Good,6.3,Alcohol,True,Obesity
+550,31,Male,5,6,0,7,Healthy,Moderate,3,Good,8.8,Alcohol,True,Obesity
+551,28,Female,7,10,39,7,Healthy,Moderate,1,Good,7.4,Alcohol,True,Obesity
+552,33,Male,7,3,37,8,Healthy,Moderate,8,Good,7.9,No,True,Obesity
+553,28,Male,6,5,21,7,Healthy,Moderate,4,Good,7.8,Both,True,No
+554,28,Female,9,6,50,7,Severe Anxiety,Low,3,Excellent,3.8,Alcohol,True,No
+555,33,Male,8,5,7,8,Healthy,Low,6,Poor,4.8,No,True,Obesity
+556,26,Female,8,4,52,11,Healthy,High,9,Good,7.2,Smoking,True,No
+557,21,Female,7,8,33,8,Healthy,Moderate,1,Very Good,3.6,Alcohol,True,Hypertension
+558,20,Male,7,10,23,6,Depression,High,1,Good,8.7,No,True,No
+559,31,Female,8,6,29,6,Moderate Anxiety,Low,3,Fair,8.7,Alcohol,False,Obesity
+560,29,Female,7,4,27,11,Healthy,High,5,Good,7.7,No,True,No
+561,30,Female,5,2,54,7,Healthy,Low,7,Good,4.8,No,True,Obesity
+562,23,Female,7,6,8,6,Healthy,Low,2,Fair,9.8,Alcohol,True,Diabetes
+563,22,Female,8,8,14,8,Depression,High,1,Very Good,11.1,No,True,No
+564,20,Male,7,6,50,8,Healthy,Low,2,Good,7.3,Smoking,True,Hypertension
+565,25,Female,5,5,18,8,Healthy,Moderate,5,Excellent,8.0,Both,True,No
+566,29,Female,8,4,48,7,Healthy,Low,6,Very Good,7.4,No,True,No
+567,26,Female,6,3,63,5,Healthy,Moderate,7,Good,8.1,Alcohol,True,No
+568,26,Female,6,7,21,11,Depression,High,2,Poor,6.8,Smoking,True,No
+569,34,Female,6,7,43,7,Healthy,Moderate,2,Good,6.9,Alcohol,False,Other Chronic Illness
+570,25,Male,6,2,6,8,Healthy,Moderate,8,Fair,8.8,Alcohol,True,No
+571,27,Female,8,9,45,9,Healthy,Low,1,Very Good,11.7,No,True,Obesity
+572,32,Male,7,7,33,8,Healthy,Moderate,2,Fair,4.2,Alcohol,True,No
+573,26,Male,6,8,39,8,Depression,Moderate,1,Fair,6.8,Alcohol,True,Obesity
+574,29,Male,8,3,17,7,Healthy,Low,6,Good,4.6,Both,True,No
+575,33,Male,8,3,0,8,Depression,Moderate,4,Fair,10.2,No,True,Obesity
+576,34,Female,8,5,40,10,Moderate Anxiety,Low,6,Fair,5.8,Both,True,Obesity
+577,22,Male,6,7,0,10,Healthy,High,2,Good,4.1,No,True,Obesity
+578,34,Male,7,9,23,6,Healthy,Moderate,2,Fair,8.3,Both,True,No
+579,27,Female,9,7,48,7,Healthy,Low,4,Poor,10.5,Alcohol,True,Obesity
+580,23,Female,8,5,33,10,Moderate Anxiety,Moderate,3,Good,8.3,Alcohol,True,No
+581,27,Female,5,3,68,9,Healthy,Moderate,5,Very Good,7.4,Alcohol,True,No
+582,35,Male,5,8,50,10,Healthy,Moderate,4,Good,7.8,No,True,No
+583,27,Female,7,4,16,7,Healthy,High,7,Good,9.8,No,True,No
+584,25,Female,8,9,30,8,Moderate Anxiety,Moderate,1,Good,5.3,No,True,No
+585,29,Male,7,5,29,9,Healthy,High,5,Good,6.8,No,True,Obesity
+586,23,Female,7,9,0,8,Healthy,Moderate,1,Excellent,6.1,No,False,No
+587,21,Female,5,7,11,8,Healthy,Low,3,Poor,4.7,Alcohol,False,No
+588,21,Female,8,5,18,5,Healthy,Moderate,4,Good,6.3,Alcohol,True,No
+589,21,Female,8,4,0,8,Depression,Moderate,3,Very Good,9.2,No,True,Obesity
+590,22,Male,7,5,30,7,Healthy,Moderate,3,Very Good,8.1,Smoking,True,Hypertension
+591,22,Female,8,6,25,8,Depression,High,4,Fair,8.3,Alcohol,False,No
+592,29,Female,9,6,0,11,Mild Anxiety,Moderate,2,Fair,7.3,Both,True,Obesity
+593,22,Male,6,4,38,8,Healthy,High,5,Very Good,8.0,Alcohol,True,Hypertension
+594,25,Female,7,5,44,9,Mild Anxiety,Moderate,3,Fair,5.4,No,True,No
+595,33,Male,6,6,34,7,Healthy,Moderate,3,Very Good,6.4,Alcohol,True,Hypertension
+596,27,Female,8,1,23,8,Healthy,Moderate,9,Very Good,7.4,Alcohol,True,Diabetes
+597,30,Male,7,6,41,11,Mild Anxiety,Moderate,4,Very Good,7.6,No,False,Obesity
+598,22,Male,7,4,43,6,Healthy,High,5,Fair,7.6,No,True,No
+599,22,Male,8,3,36,5,Mild Anxiety,Moderate,7,Very Good,6.7,No,True,No
+600,20,Male,7,2,13,8,Healthy,Low,8,Good,6.2,No,True,No
+601,22,Female,8,2,35,6,Depression,Moderate,9,Very Good,12.0,Alcohol,True,Diabetes
+602,24,Male,7,3,53,9,Healthy,Moderate,6,Poor,8.8,Alcohol,True,Obesity
+603,22,Female,6,4,18,10,Healthy,Low,5,Poor,7.8,No,True,No
+604,21,Male,8,9,71,8,Healthy,Low,1,Good,6.5,Alcohol,True,No
+605,21,Male,8,4,19,7,Moderate Anxiety,Moderate,5,Fair,6.1,Alcohol,True,Obesity
+606,27,Male,6,6,30,8,Severe Anxiety,Moderate,4,Good,6.7,No,True,Obesity
+607,23,Female,8,6,16,9,Healthy,Moderate,5,Very Good,7.6,No,True,Obesity
+608,25,Male,8,6,34,5,Depression,Low,4,Good,3.2,No,True,Diabetes
+609,27,Female,6,5,0,8,Healthy,Low,3,Very Good,3.9,Alcohol,True,Obesity
+610,30,Female,9,3,19,8,Healthy,Moderate,8,Poor,5.7,No,True,No
+611,20,Female,6,8,8,8,Depression,Moderate,1,Fair,7.4,Alcohol,True,No
+612,32,Female,6,9,32,7,Depression,Low,1,Poor,6.5,Alcohol,True,No
+613,29,Female,6,2,49,9,Mild Anxiety,Moderate,7,Good,10.0,Alcohol,True,Obesity
+614,21,Female,8,3,42,6,Depression,Moderate,7,Very Good,4.0,No,True,No
+615,33,Female,8,5,0,7,Healthy,Low,3,Fair,5.5,No,True,No
+616,34,Female,6,4,70,10,Depression,Low,7,Good,10.0,Alcohol,True,No
+617,20,Female,7,7,35,9,Healthy,Low,1,Good,7.3,Smoking,True,No
+618,24,Male,7,4,14,5,Healthy,High,5,Excellent,8.8,Alcohol,True,Obesity
+619,32,Male,5,10,33,7,Healthy,Moderate,1,Fair,11.1,Alcohol,True,No
+620,31,Male,8,8,33,7,Healthy,Moderate,1,Fair,5.6,Alcohol,True,No
+621,22,Male,8,6,16,7,Healthy,Moderate,4,Poor,6.8,Alcohol,True,Obesity
+622,23,Male,7,8,33,7,Healthy,Moderate,3,Good,6.5,Smoking,True,No
+623,25,Female,9,8,17,6,Healthy,Moderate,4,Fair,3.1,No,True,Obesity
+624,27,Female,7,4,21,8,Healthy,Moderate,6,Very Good,6.4,Both,True,Obesity
+625,29,Female,9,4,16,9,Healthy,Low,7,Good,8.8,Alcohol,True,Obesity
+626,25,Female,8,6,1,8,Healthy,Moderate,4,Good,8.1,Alcohol,True,Obesity
+627,27,Female,7,7,32,8,Healthy,Moderate,3,Good,8.2,No,True,No
+628,31,Female,6,6,41,6,Moderate Anxiety,Moderate,3,Fair,6.2,Alcohol,True,Hypertension
+629,20,Female,8,2,40,11,Depression,Moderate,8,Good,5.7,Alcohol,True,No
+630,23,Male,7,4,46,9,Moderate Anxiety,Low,6,Excellent,9.5,No,True,No
+631,31,Male,6,5,36,9,Healthy,Moderate,4,Very Good,6.0,No,True,No
+632,33,Male,5,5,19,9,Moderate Anxiety,Moderate,4,Very Good,7.6,Smoking,True,No
+633,27,Male,7,9,46,10,Healthy,High,1,Very Good,7.3,Alcohol,True,Obesity
+634,28,Female,7,3,2,8,Healthy,Moderate,7,Fair,9.9,Alcohol,True,No
+635,21,Female,8,7,11,7,Healthy,Moderate,1,Fair,8.9,No,True,Hypertension
+636,26,Female,8,8,10,8,Depression,Moderate,1,Poor,4.4,Alcohol,True,No
+637,28,Male,5,10,51,9,Healthy,High,1,Good,4.6,Alcohol,True,No
+638,23,Female,8,5,48,9,Healthy,Moderate,6,Fair,8.2,Alcohol,False,Other Chronic Illness
+639,24,Female,6,6,39,8,Healthy,Moderate,5,Good,6.9,Alcohol,False,No
+640,25,Female,8,7,51,6,Depression,Moderate,3,Good,6.1,Alcohol,False,Diabetes
+641,20,Male,8,6,12,8,Mild Anxiety,Moderate,4,Very Good,9.0,Alcohol,True,No
+642,24,Female,7,5,36,10,Healthy,High,6,Very Good,7.4,No,True,No
+643,23,Male,8,6,27,8,Healthy,Low,5,Excellent,7.1,Both,True,No
+644,25,Male,6,1,46,8,Healthy,Low,7,Poor,8.6,Alcohol,True,Obesity
+645,21,Male,7,7,27,7,Mild Anxiety,High,1,Poor,6.2,No,True,No
+646,33,Male,8,6,22,8,Healthy,Moderate,5,Good,10.1,Alcohol,True,No
+647,29,Female,7,5,40,10,Depression,Moderate,4,Fair,5.4,Smoking,False,No
+648,30,Male,7,10,47,8,Healthy,Moderate,1,Fair,8.3,No,True,Obesity
+649,32,Male,7,4,16,9,Mild Anxiety,Low,4,Good,9.9,No,True,Obesity
+650,27,Female,8,5,28,8,Healthy,Moderate,4,Fair,4.2,Alcohol,True,Hypertension
+651,21,Female,6,9,8,8,Healthy,Moderate,1,Good,6.3,No,True,No
+652,28,Male,6,4,0,7,Healthy,Moderate,8,Good,9.3,Alcohol,True,Obesity
+653,29,Female,8,4,34,9,Healthy,Moderate,5,Good,9.3,No,True,Obesity
+654,31,Male,8,5,42,8,Healthy,High,4,Good,6.7,Alcohol,True,Obesity
+655,26,Male,5,7,35,8,Severe Anxiety,Low,3,Good,5.5,No,True,Obesity
+656,21,Male,6,6,0,8,Healthy,High,4,Fair,8.9,No,True,Obesity
+657,24,Male,6,3,22,10,Mild Anxiety,Low,7,Fair,9.4,Smoking,True,No
+658,25,Female,6,4,0,6,Depression,Moderate,7,Good,4.7,Alcohol,True,Obesity
+659,30,Male,7,4,57,9,Healthy,High,5,Very Good,4.6,Alcohol,True,Obesity
+660,28,Female,8,5,8,7,Moderate Anxiety,Moderate,4,Very Good,7.5,No,True,No
+661,25,Female,8,6,55,8,Mild Anxiety,Moderate,4,Good,8.3,Alcohol,True,No
+662,35,Female,7,6,48,5,Healthy,Moderate,3,Fair,6.4,Alcohol,True,Other Chronic Illness
+663,29,Female,7,2,11,8,Depression,Moderate,7,Good,8.4,Both,True,No
+664,23,Male,8,8,7,8,Healthy,Low,2,Good,5.6,Both,False,Obesity
+665,21,Female,7,6,37,6,Healthy,High,4,Good,2.8,Alcohol,True,No
+666,22,Male,9,8,13,8,Moderate Anxiety,Moderate,1,Good,6.2,Alcohol,True,No
+667,23,Female,7,6,32,10,Healthy,Moderate,4,Good,7.1,Alcohol,True,No
+668,22,Female,6,8,20,6,Healthy,Moderate,1,Good,6.4,Alcohol,True,No
+669,22,Male,8,6,0,9,Healthy,Low,4,Very Good,4.7,No,True,No
+670,24,Male,6,8,0,8,Depression,Low,2,Fair,3.4,No,True,No
+671,22,Male,8,7,34,8,Depression,Moderate,4,Very Good,6.0,No,True,Obesity
+672,33,Female,5,5,18,7,Healthy,Moderate,6,Fair,8.8,No,False,Other Chronic Illness
+673,21,Female,6,10,18,7,Mild Anxiety,Moderate,1,Fair,9.5,No,True,No
+674,28,Male,8,7,43,7,Depression,High,4,Excellent,9.4,Alcohol,True,Hypertension
+675,26,Male,6,7,53,6,Healthy,Low,3,Excellent,5.4,Alcohol,True,Hypertension
+676,35,Male,8,3,24,7,Healthy,Moderate,7,Poor,4.7,Alcohol,True,Hypertension
+677,21,Male,6,3,23,8,Mild Anxiety,Low,7,Good,8.0,No,True,Hypertension
+678,26,Female,7,6,40,10,Depression,Moderate,4,Fair,8.3,No,True,No
+679,35,Male,8,6,2,9,Depression,Low,3,Good,7.8,Alcohol,True,No
+680,33,Male,7,4,34,8,Healthy,High,6,Very Good,3.0,No,True,No
+681,32,Male,6,6,41,6,Healthy,Low,3,Excellent,5.3,Alcohol,True,No
+682,23,Male,6,9,43,7,Healthy,High,1,Good,6.9,Both,True,Obesity
+683,22,Female,5,7,0,8,Healthy,Moderate,4,Good,8.0,No,True,No
+684,30,Male,6,3,14,7,Healthy,High,7,Good,8.5,No,True,Obesity
+685,34,Female,8,5,12,8,Severe Anxiety,Moderate,7,Good,7.3,Alcohol,True,Obesity
+686,28,Male,9,4,31,8,Healthy,High,4,Very Good,7.7,Both,False,Other Chronic Illness
+687,28,Male,8,5,39,8,Depression,Low,4,Very Good,7.2,Alcohol,True,Obesity
+688,24,Female,8,5,59,8,Healthy,Moderate,5,Good,8.4,Smoking,True,No
+689,31,Male,8,5,20,9,Healthy,High,6,Good,7.6,No,False,Hypertension
+690,22,Female,8,3,20,9,Healthy,Low,7,Fair,7.1,Both,False,No
+691,24,Female,6,5,52,8,Healthy,Low,5,Poor,6.5,No,True,Obesity
+692,26,Male,8,4,35,10,Healthy,Moderate,4,Very Good,7.2,No,True,Obesity
+693,27,Female,8,1,55,11,Depression,High,7,Good,8.0,Smoking,True,Obesity
+694,23,Female,7,10,35,8,Depression,Moderate,1,Good,7.5,Both,True,No
+695,21,Female,5,8,6,8,Healthy,Moderate,1,Good,7.8,No,True,Obesity
+696,29,Female,7,5,3,8,Healthy,Low,4,Very Good,9.7,No,True,No
+697,24,Female,7,6,0,10,Depression,Low,4,Fair,7.5,No,True,No
+698,28,Female,8,3,43,10,Healthy,High,6,Very Good,5.7,No,True,Obesity
+699,22,Female,7,9,53,6,Healthy,Low,2,Very Good,8.8,No,True,No
+700,27,Female,7,9,66,8,Healthy,Moderate,2,Excellent,4.3,Both,True,Other Chronic Illness
+701,28,Male,9,6,46,8,Depression,High,2,Good,4.8,Alcohol,True,No
+702,20,Male,5,8,53,8,Healthy,Low,1,Fair,7.7,Alcohol,True,Obesity
+703,25,Female,7,6,18,7,Healthy,Moderate,1,Good,8.0,Alcohol,True,No
+704,21,Male,5,3,6,10,Depression,Low,6,Good,4.5,Alcohol,True,Obesity
+705,20,Female,8,5,47,8,Healthy,Moderate,5,Fair,6.2,Alcohol,True,Obesity
+706,35,Female,8,6,38,9,Healthy,Low,3,Good,5.8,Alcohol,True,Obesity
+707,24,Male,6,5,32,10,Healthy,Moderate,5,Good,6.0,No,True,No
+708,32,Female,8,5,37,9,Depression,Moderate,3,Very Good,8.9,Alcohol,True,Other Chronic Illness
+709,23,Female,6,5,36,8,Healthy,Moderate,5,Poor,8.4,Alcohol,True,No
+710,30,Female,8,5,55,8,Depression,Moderate,4,Good,7.0,Smoking,True,No
+711,31,Female,8,6,55,7,Mild Anxiety,Low,4,Very Good,5.9,Both,True,No
+712,29,Male,8,3,40,8,Healthy,Moderate,6,Very Good,4.3,Alcohol,True,Obesity
+713,27,Female,5,4,46,7,Depression,Moderate,4,Very Good,9.8,Alcohol,True,No
+714,26,Female,9,3,40,8,Healthy,Moderate,5,Very Good,8.2,No,True,Obesity
+715,25,Female,8,7,20,7,Healthy,Low,3,Very Good,5.6,Alcohol,True,Obesity
+716,34,Male,6,1,45,6,Healthy,Moderate,9,Good,8.4,Alcohol,False,No
+717,32,Female,8,8,2,7,Healthy,Low,3,Good,6.9,No,True,Other Chronic Illness
+718,35,Male,6,8,51,5,Healthy,Moderate,2,Poor,6.4,Alcohol,True,No
+719,21,Male,8,5,6,9,Healthy,Low,5,Poor,7.9,Alcohol,False,Obesity
+720,31,Female,5,1,35,9,Healthy,Moderate,7,Fair,5.5,No,True,No
+721,34,Female,8,5,13,8,Depression,Low,4,Fair,6.3,Both,True,Hypertension
+722,22,Male,7,5,41,7,Healthy,High,4,Fair,7.2,No,True,No
+723,20,Female,5,3,29,6,Depression,High,8,Fair,6.0,Both,True,No
+724,31,Male,6,4,0,5,Healthy,Low,6,Poor,8.3,Alcohol,True,No
+725,28,Male,5,9,38,7,Healthy,Moderate,2,Very Good,10.7,No,True,No
+726,33,Female,7,7,18,10,Healthy,Low,3,Poor,5.5,Alcohol,True,No
+727,22,Female,6,4,47,7,Healthy,Moderate,5,Very Good,3.7,Alcohol,True,No
+728,32,Male,7,2,30,8,Healthy,Moderate,8,Fair,3.0,Alcohol,True,No
+729,23,Male,6,5,37,6,Severe Anxiety,Moderate,5,Very Good,6.7,Alcohol,True,Obesity
+730,22,Male,6,5,10,7,Depression,Moderate,4,Very Good,5.7,Alcohol,True,Hypertension
+731,22,Male,8,6,18,8,Depression,Low,3,Good,7.4,Alcohol,True,Obesity
+732,32,Female,5,4,20,8,Healthy,Moderate,5,Good,7.3,Both,True,Diabetes
+733,30,Female,8,7,47,7,Depression,Low,4,Poor,3.8,No,True,Obesity
+734,28,Female,8,9,63,6,Healthy,Moderate,1,Excellent,3.4,Alcohol,True,Obesity
+735,25,Female,8,7,13,8,Healthy,Moderate,4,Very Good,7.6,No,True,No
+736,33,Female,7,5,51,7,Depression,Moderate,4,Very Good,7.3,Alcohol,False,Obesity
+737,26,Male,8,5,0,7,Mild Anxiety,Low,3,Good,6.1,Alcohol,True,No
+738,32,Female,6,5,6,11,Healthy,Moderate,6,Good,3.7,No,True,Obesity
+739,26,Female,5,8,10,8,Healthy,Moderate,2,Very Good,7.9,No,True,Obesity
+740,25,Female,6,4,2,8,Healthy,Low,7,Fair,9.5,No,True,No
+741,27,Female,8,6,0,8,Moderate Anxiety,Moderate,4,Good,7.6,Alcohol,True,Obesity
+742,24,Female,5,6,38,8,Healthy,High,6,Fair,5.3,Alcohol,True,No
+743,31,Male,7,4,25,8,Depression,High,6,Very Good,7.1,Both,True,No
+744,27,Male,9,3,37,8,Healthy,Moderate,6,Fair,4.3,Alcohol,True,No
+745,23,Male,8,6,43,9,Healthy,Moderate,4,Fair,9.1,No,True,Obesity
+746,33,Female,7,5,35,7,Healthy,Low,6,Good,7.2,Smoking,True,Obesity
+747,25,Male,5,7,43,8,Healthy,High,2,Very Good,3.5,Alcohol,False,Obesity
+748,28,Male,8,4,28,8,Healthy,Low,5,Good,6.4,Alcohol,True,No
+749,34,Female,7,8,6,10,Moderate Anxiety,High,1,Fair,7.9,No,True,Hypertension
+750,29,Female,5,4,51,8,Depression,Moderate,3,Poor,6.3,Alcohol,True,Obesity
+751,21,Female,5,9,18,8,Depression,Moderate,1,Very Good,6.4,Both,True,No
+752,34,Male,8,2,11,6,Depression,High,6,Excellent,4.6,Alcohol,True,Obesity
+753,29,Male,8,6,26,8,Depression,Low,4,Very Good,8.1,No,True,No
+754,25,Female,8,6,11,6,Healthy,Moderate,4,Good,5.7,Alcohol,True,No
+755,22,Female,8,4,21,8,Depression,Moderate,5,Very Good,2.7,Both,True,No
+756,32,Male,7,6,36,6,Healthy,Low,5,Good,6.3,No,True,Obesity
+757,29,Male,7,8,36,8,Healthy,Moderate,1,Good,9.0,Alcohol,True,No
+758,28,Female,7,1,12,7,Healthy,Moderate,10,Good,6.2,Both,False,No
+759,33,Female,6,7,20,8,Healthy,Moderate,3,Good,10.5,No,False,No
+760,32,Male,7,1,51,10,Healthy,Low,7,Very Good,7.9,Alcohol,True,No
+761,22,Female,8,4,39,7,Depression,High,8,Good,7.7,Alcohol,True,No
+762,24,Male,7,9,71,8,Healthy,Low,1,Good,6.7,Alcohol,True,No
+763,23,Male,8,4,53,8,Healthy,Low,5,Fair,6.9,Alcohol,True,Obesity
+764,31,Male,7,3,52,5,Healthy,Low,5,Poor,6.5,No,True,No
+765,20,Male,7,5,2,9,Healthy,Low,4,Good,6.4,Alcohol,True,Obesity
+766,28,Female,7,10,45,6,Healthy,Low,1,Fair,8.1,No,True,Obesity
+767,31,Female,7,2,28,8,Healthy,High,8,Fair,5.1,Alcohol,True,No
+768,33,Male,8,3,18,8,Healthy,Moderate,6,Good,4.8,No,True,No
+769,25,Male,6,8,33,8,Healthy,Low,2,Good,4.8,No,True,Obesity
+770,32,Male,7,9,48,8,Severe Anxiety,Low,1,Very Good,11.1,Both,True,No
+771,21,Male,5,5,40,7,Moderate Anxiety,Moderate,3,Good,8.1,Alcohol,True,No
+772,33,Male,7,3,12,5,Healthy,High,6,Very Good,7.6,Both,True,No
+773,21,Female,7,10,44,9,Healthy,Low,1,Excellent,4.9,No,True,Diabetes
+774,26,Female,8,9,17,8,Healthy,Low,1,Very Good,8.2,Alcohol,True,Hypertension
+775,32,Female,9,7,34,9,Severe Anxiety,Low,2,Good,6.8,No,True,Other Chronic Illness
+776,22,Female,7,4,23,9,Healthy,Low,6,Good,7.4,Alcohol,True,Obesity
+777,23,Male,8,5,25,9,Healthy,Low,6,Excellent,5.0,Alcohol,True,No
+778,31,Male,7,5,45,8,Severe Anxiety,Moderate,4,Fair,7.3,No,True,No
+779,31,Male,7,6,9,8,Healthy,Low,5,Fair,6.2,Both,True,No
+780,29,Male,5,8,68,9,Healthy,Moderate,1,Good,5.5,No,False,No
+781,30,Male,6,7,0,8,Healthy,Low,4,Poor,8.5,Alcohol,True,No
+782,28,Female,7,3,18,7,Depression,High,6,Excellent,3.9,Both,True,No
+783,23,Male,7,8,37,10,Depression,High,1,Good,8.1,Smoking,True,No
+784,25,Female,5,6,41,10,Mild Anxiety,Moderate,4,Good,8.4,Both,True,No
+785,22,Female,6,7,27,8,Healthy,Moderate,2,Good,5.2,No,True,No
+786,34,Female,6,8,28,6,Healthy,Moderate,1,Good,5.4,No,True,Other Chronic Illness
+787,29,Female,9,3,38,8,Depression,Moderate,6,Poor,6.6,No,True,Hypertension
+788,26,Male,6,5,25,9,Depression,Moderate,4,Good,7.6,Alcohol,True,Other Chronic Illness
+789,27,Female,7,4,57,10,Healthy,Moderate,7,Very Good,6.7,Alcohol,True,No
+790,34,Female,6,2,46,7,Depression,High,6,Good,7.9,No,True,No
+791,22,Female,7,6,47,6,Healthy,High,4,Very Good,10.5,Alcohol,True,No
+792,29,Male,6,10,10,10,Healthy,Moderate,1,Fair,6.0,No,True,No
+793,27,Male,6,2,28,8,Mild Anxiety,Moderate,8,Fair,3.6,No,True,No
+794,29,Male,7,5,23,8,Healthy,Low,6,Fair,8.7,Alcohol,True,Other Chronic Illness
+795,20,Female,5,7,9,11,Depression,Low,2,Good,10.4,Alcohol,True,Other Chronic Illness
+796,33,Female,5,6,37,6,Healthy,Moderate,3,Very Good,7.8,Smoking,True,No
+797,34,Male,6,5,19,8,Healthy,Low,5,Very Good,4.8,No,True,No
+798,28,Female,5,3,43,6,Depression,High,7,Good,6.8,Alcohol,True,No
+799,30,Male,5,6,8,8,Depression,Low,3,Good,4.8,No,True,No
+800,34,Male,6,4,64,9,Healthy,Moderate,6,Very Good,8.3,No,True,No
+801,30,Female,8,1,12,8,Healthy,Moderate,8,Fair,4.3,Alcohol,True,No
+802,22,Female,7,8,34,11,Healthy,Moderate,1,Fair,6.4,Smoking,True,No
+803,28,Female,7,7,45,8,Healthy,Moderate,2,Excellent,5.0,No,True,No
+804,29,Female,6,6,18,8,Depression,High,5,Good,7.3,No,True,No
+805,26,Male,9,6,47,7,Depression,Moderate,1,Excellent,6.3,Alcohol,True,No
+806,31,Male,7,8,5,8,Healthy,Moderate,2,Good,7.4,No,True,No
+807,34,Male,5,6,59,8,Healthy,Low,4,Good,7.0,Smoking,True,Other Chronic Illness
+808,34,Male,7,7,30,6,Healthy,Moderate,1,Fair,5.0,Alcohol,False,No
+809,26,Male,5,5,18,8,Depression,High,5,Fair,8.3,No,True,Obesity
+810,21,Female,6,8,24,8,Healthy,Moderate,2,Good,6.9,Alcohol,True,Obesity
+811,35,Male,7,6,46,9,Healthy,High,4,Good,5.0,Alcohol,True,Other Chronic Illness
+812,33,Male,8,6,18,8,Healthy,Moderate,1,Fair,11.5,No,True,Obesity
+813,21,Male,7,3,15,9,Healthy,Low,8,Fair,8.0,Alcohol,True,Obesity
+814,34,Female,8,6,25,5,Healthy,Low,3,Poor,6.7,No,True,Obesity
+815,33,Female,9,4,6,7,Healthy,Moderate,6,Good,9.8,Alcohol,True,No
+816,28,Female,6,4,66,8,Depression,Moderate,6,Good,10.7,No,True,No
+817,29,Female,6,4,18,8,Depression,Moderate,5,Fair,6.7,Smoking,True,Other Chronic Illness
+818,26,Male,7,3,46,5,Severe Anxiety,Low,7,Fair,7.7,Alcohol,True,Obesity
+819,20,Male,7,10,34,9,Healthy,Moderate,1,Fair,5.0,No,True,Other Chronic Illness
+820,25,Female,7,8,10,9,Healthy,Moderate,1,Good,6.7,Smoking,True,Obesity
+821,32,Female,8,9,29,8,Mild Anxiety,Moderate,2,Fair,6.6,No,True,Obesity
+822,20,Male,8,3,45,6,Healthy,Low,6,Very Good,7.4,Alcohol,True,Obesity
+823,25,Male,7,6,26,9,Depression,Low,3,Poor,7.7,Alcohol,True,Obesity
+824,26,Female,6,3,53,8,Mild Anxiety,Low,6,Fair,8.1,No,True,Hypertension
+825,28,Female,8,4,50,9,Healthy,Low,6,Very Good,7.5,Both,True,Obesity
+826,34,Female,9,4,48,9,Depression,Low,5,Very Good,4.6,Alcohol,True,Obesity
+827,25,Female,8,8,20,9,Depression,Low,2,Fair,5.1,No,True,Obesity
+828,25,Male,5,5,8,8,Healthy,Moderate,3,Very Good,5.9,Alcohol,False,Obesity
+829,31,Male,7,8,17,6,Healthy,Moderate,1,Good,6.4,Alcohol,True,No
+830,26,Male,5,7,33,8,Healthy,High,2,Very Good,9.1,Both,True,No
+831,23,Female,6,10,40,8,Healthy,Low,1,Good,4.7,No,True,Obesity
+832,26,Female,5,3,0,9,Healthy,Moderate,6,Good,6.3,Alcohol,True,Hypertension
+833,22,Male,7,8,29,7,Healthy,Moderate,3,Excellent,8.9,Alcohol,True,No
+834,22,Male,8,8,33,7,Depression,Low,2,Fair,6.4,Alcohol,True,No
+835,27,Male,5,4,24,10,Healthy,High,5,Good,7.9,Alcohol,True,Obesity
+836,26,Male,7,8,55,9,Healthy,Low,1,Good,6.7,No,True,Obesity
+837,34,Female,7,6,38,10,Mild Anxiety,High,3,Poor,7.5,Alcohol,True,Obesity
+838,25,Male,7,5,56,9,Healthy,High,5,Poor,6.5,Alcohol,True,Obesity
+839,28,Male,6,4,25,8,Depression,Moderate,7,Fair,8.3,Both,True,No
+840,29,Male,7,4,48,8,Healthy,Moderate,6,Good,3.9,No,True,No
+841,20,Male,8,10,62,10,Healthy,Moderate,1,Good,6.3,Alcohol,True,No
+842,30,Male,5,6,56,8,Healthy,Moderate,3,Good,7.6,Both,True,Obesity
+843,22,Male,5,7,8,8,Moderate Anxiety,Moderate,2,Poor,8.1,Alcohol,True,No
+844,35,Male,7,4,24,7,Healthy,Low,5,Good,10.0,Smoking,True,Diabetes
+845,22,Female,9,4,23,8,Moderate Anxiety,Low,6,Very Good,6.2,Smoking,True,Hypertension
+846,26,Female,8,8,39,9,Healthy,Moderate,1,Good,10.0,Alcohol,True,Hypertension
+847,21,Female,8,3,43,7,Healthy,Moderate,7,Good,5.7,Alcohol,True,Obesity
+848,35,Female,7,5,13,7,Healthy,High,4,Very Good,9.7,No,True,No
+849,27,Male,7,6,31,8,Depression,Low,4,Very Good,8.6,Alcohol,True,Obesity
+850,29,Female,5,6,0,7,Depression,High,4,Good,5.2,No,True,No
+851,20,Female,7,5,58,7,Healthy,Low,2,Very Good,7.6,Alcohol,False,No
+852,31,Male,8,6,19,8,Healthy,Moderate,6,Good,6.9,Alcohol,True,No
+853,23,Male,7,7,31,10,Healthy,Moderate,2,Very Good,8.3,Alcohol,True,No
+854,33,Female,8,7,23,8,Healthy,Moderate,1,Fair,6.6,No,True,Obesity
+855,23,Female,8,4,52,7,Healthy,Low,6,Fair,6.4,Both,True,Hypertension
+856,22,Male,6,5,0,6,Depression,Moderate,5,Poor,9.7,No,True,No
+857,20,Female,8,8,29,8,Depression,High,1,Very Good,6.8,No,True,No
+858,27,Male,5,7,27,8,Healthy,Moderate,3,Good,8.7,No,True,Diabetes
+859,28,Male,7,3,20,9,Healthy,Moderate,7,Fair,6.5,Both,True,Obesity
+860,20,Male,6,6,64,8,Depression,High,4,Fair,10.3,Both,True,No
+861,32,Male,5,2,12,9,Depression,Moderate,8,Very Good,5.6,Alcohol,True,Hypertension
+862,26,Female,7,6,45,7,Healthy,Moderate,3,Very Good,5.8,Smoking,True,Obesity
+863,28,Male,6,9,37,8,Healthy,Low,2,Good,10.0,No,True,Diabetes
+864,26,Male,7,4,55,7,Healthy,High,4,Good,6.1,Both,True,No
+865,26,Female,7,4,16,10,Healthy,Moderate,6,Good,10.2,No,True,Diabetes
+866,28,Male,5,7,15,8,Healthy,Low,3,Good,8.8,No,True,Diabetes
+867,22,Female,6,2,51,8,Healthy,Low,8,Very Good,6.7,No,True,Obesity
+868,22,Female,7,4,38,7,Mild Anxiety,High,5,Fair,3.4,Alcohol,False,Diabetes
+869,33,Female,6,7,0,7,Healthy,Low,1,Good,7.0,Alcohol,True,Other Chronic Illness
+870,34,Male,8,4,19,8,Healthy,High,6,Good,7.2,Alcohol,True,No
+871,25,Female,8,5,37,7,Healthy,Low,5,Good,9.3,Both,False,Other Chronic Illness
+872,24,Female,8,7,46,8,Depression,Moderate,4,Good,10.2,Alcohol,True,Hypertension
+873,29,Male,8,6,16,7,Depression,Moderate,2,Good,5.6,No,True,Obesity
+874,26,Female,7,6,0,8,Healthy,Moderate,5,Fair,8.6,Alcohol,True,No
+875,20,Female,8,5,40,9,Healthy,High,7,Good,8.5,Alcohol,True,No
+876,22,Female,6,6,5,9,Depression,Moderate,3,Fair,9.1,Smoking,True,Obesity
+877,31,Female,6,5,0,9,Healthy,Moderate,3,Fair,8.0,Alcohol,True,Obesity
+878,30,Female,8,6,0,7,Healthy,Low,3,Fair,3.1,Alcohol,True,No
+879,20,Male,7,5,46,6,Healthy,Low,5,Very Good,6.7,No,True,Hypertension
+880,23,Female,8,5,32,8,Healthy,Low,5,Good,4.7,Alcohol,True,No
+881,23,Female,8,4,25,8,Healthy,Moderate,5,Good,6.6,Both,True,Other Chronic Illness
+882,30,Male,8,5,57,8,Depression,Low,6,Very Good,9.0,No,False,Obesity
+883,20,Male,8,4,42,5,Healthy,Low,4,Good,7.6,Smoking,True,No
+884,21,Male,7,3,62,7,Healthy,Moderate,5,Good,9.3,Alcohol,True,Obesity
+885,32,Female,6,6,2,5,Depression,Moderate,5,Good,7.7,No,True,Obesity
+886,22,Male,7,6,29,10,Healthy,Moderate,1,Good,4.4,Both,False,No
+887,30,Female,7,7,0,7,Healthy,Low,2,Good,2.0,Alcohol,True,Obesity
+888,23,Female,7,5,25,8,Healthy,Low,8,Good,7.3,No,True,No
+889,21,Male,8,6,25,5,Healthy,High,3,Very Good,6.6,No,True,Obesity
+890,23,Male,8,7,42,8,Healthy,Low,1,Very Good,5.0,No,True,No
+891,31,Female,7,6,30,8,Healthy,High,3,Fair,3.6,Smoking,True,No
+892,33,Male,6,4,42,10,Mild Anxiety,High,5,Fair,5.5,Alcohol,True,No
+893,32,Female,7,6,44,10,Mild Anxiety,Moderate,4,Good,6.6,Both,True,No
+894,26,Male,6,6,73,8,Mild Anxiety,Low,4,Fair,8.3,No,True,Obesity
+895,30,Male,8,6,23,10,Healthy,High,2,Poor,7.4,No,True,No
+896,23,Male,6,1,11,11,Healthy,Moderate,10,Very Good,10.2,No,True,No
+897,24,Female,6,6,34,9,Healthy,Moderate,4,Fair,4.9,Alcohol,True,Obesity
+898,33,Male,5,10,13,9,Healthy,Moderate,1,Excellent,8.8,Both,True,No
+899,20,Female,8,5,59,7,Depression,Low,4,Very Good,7.1,Alcohol,True,Hypertension
+900,21,Female,7,4,24,8,Healthy,Low,7,Very Good,8.4,No,True,Other Chronic Illness
+901,23,Female,6,6,18,6,Healthy,Moderate,3,Fair,6.1,Smoking,True,Obesity
+902,20,Female,5,6,20,6,Moderate Anxiety,Moderate,4,Fair,9.1,Alcohol,True,No
+903,22,Male,7,8,44,11,Healthy,Moderate,1,Good,7.6,No,True,No
+904,29,Female,6,3,26,8,Healthy,Moderate,6,Fair,5.6,Smoking,True,Other Chronic Illness
+905,26,Female,8,7,17,9,Depression,Moderate,3,Good,7.0,No,True,No
+906,33,Male,7,7,63,9,Depression,Moderate,2,Good,6.5,No,True,No
+907,32,Female,7,5,12,10,Mild Anxiety,High,4,Fair,8.0,No,True,No
+908,25,Male,6,6,30,11,Healthy,Low,3,Fair,4.6,Alcohol,True,No
+909,23,Female,9,8,43,7,Healthy,Moderate,2,Very Good,6.9,Alcohol,False,Obesity
+910,25,Male,7,7,0,5,Moderate Anxiety,Low,2,Fair,7.8,No,True,Obesity
+911,29,Female,8,3,39,8,Healthy,Moderate,6,Poor,7.1,No,False,Other Chronic Illness
+912,24,Male,6,7,8,6,Healthy,Moderate,3,Good,9.7,Alcohol,True,Obesity
+913,29,Female,7,5,46,5,Depression,High,3,Excellent,8.5,Both,True,No
+914,26,Female,5,6,10,8,Healthy,Low,2,Good,7.0,Alcohol,True,No
+915,28,Male,7,6,43,9,Moderate Anxiety,High,4,Fair,7.4,No,True,Other Chronic Illness
+916,26,Male,9,5,52,8,Healthy,Low,4,Good,7.6,No,True,No
+917,24,Male,7,8,47,8,Healthy,Moderate,3,Very Good,7.8,No,True,No
+918,34,Male,5,5,35,8,Healthy,Low,5,Very Good,3.3,No,True,Obesity
+919,31,Female,5,3,25,7,Depression,High,7,Good,6.4,Alcohol,True,Hypertension
+920,22,Female,7,5,18,5,Healthy,Moderate,6,Good,4.0,Alcohol,True,No
+921,33,Male,6,6,59,9,Healthy,Moderate,3,Good,9.6,Alcohol,True,Obesity
+922,27,Female,5,8,16,8,Mild Anxiety,High,2,Fair,6.9,Alcohol,True,Other Chronic Illness
+923,33,Male,8,7,9,9,Mild Anxiety,Low,2,Good,6.6,No,True,No
+924,32,Male,7,4,43,5,Depression,Low,8,Very Good,8.8,No,True,Obesity
+925,26,Female,6,10,14,9,Healthy,High,1,Excellent,7.8,Alcohol,True,No
+926,20,Female,8,6,10,8,Healthy,Moderate,4,Fair,4.7,No,True,Hypertension
+927,24,Female,5,8,1,8,Depression,Low,2,Poor,6.9,No,True,Obesity
+928,28,Female,9,5,20,8,Mild Anxiety,Moderate,6,Good,6.3,Alcohol,True,Other Chronic Illness
+929,29,Female,6,7,28,10,Healthy,Moderate,2,Good,3.5,No,True,No
+930,23,Female,8,7,34,8,Healthy,Low,2,Very Good,5.6,No,True,No
+931,22,Female,7,8,49,8,Depression,Low,2,Fair,6.6,Smoking,True,No
+932,32,Male,8,8,40,11,Healthy,Low,2,Fair,6.8,Smoking,True,Hypertension
+933,35,Male,9,7,26,9,Mild Anxiety,Moderate,3,Good,4.0,No,True,No
+934,28,Male,6,5,26,8,Healthy,High,4,Good,9.3,No,True,No
+935,22,Male,9,4,40,9,Healthy,High,4,Very Good,6.8,Alcohol,True,No
+936,24,Male,7,6,55,8,Healthy,Moderate,4,Good,7.1,No,False,No
+937,20,Female,7,7,32,7,Healthy,Low,3,Very Good,7.8,Alcohol,True,No
+938,34,Male,6,5,20,8,Healthy,High,4,Good,5.4,No,True,Obesity
+939,21,Male,7,8,10,10,Healthy,Moderate,3,Very Good,7.9,No,True,No
+940,28,Male,6,8,1,10,Healthy,Low,1,Good,6.3,Alcohol,True,No
+941,24,Male,7,4,43,8,Moderate Anxiety,High,4,Very Good,5.2,Smoking,True,Obesity
+942,28,Male,7,4,41,8,Depression,Moderate,5,Fair,8.1,No,True,Obesity
+943,30,Male,8,5,41,7,Severe Anxiety,Moderate,4,Good,10.0,No,True,No
+944,32,Male,8,6,27,11,Healthy,Moderate,4,Fair,8.4,No,True,No
+945,23,Female,7,4,58,11,Healthy,Low,5,Good,8.8,No,True,Obesity
+946,20,Female,6,8,20,8,Healthy,Low,3,Good,6.0,Both,True,No
+947,22,Male,6,6,49,9,Depression,Moderate,5,Fair,3.8,Alcohol,False,Obesity
+948,34,Female,6,6,29,9,Depression,Low,3,Excellent,10.0,Alcohol,True,No
+949,33,Female,5,3,17,8,Depression,Moderate,8,Fair,11.1,Alcohol,True,No
+950,29,Female,6,3,41,6,Healthy,Moderate,5,Very Good,10.1,Smoking,True,No
+951,29,Female,6,6,38,8,Healthy,Moderate,5,Excellent,6.3,Smoking,True,Obesity
+952,30,Male,9,1,37,8,Healthy,Moderate,10,Poor,4.7,No,True,Obesity
+953,22,Female,7,8,31,8,Healthy,Moderate,2,Good,4.9,No,True,No
+954,34,Female,6,5,29,8,Healthy,High,4,Fair,3.6,Alcohol,True,Hypertension
+955,26,Female,7,10,77,10,Depression,Moderate,1,Poor,6.8,Alcohol,True,No
+956,25,Male,6,10,53,7,Healthy,Low,1,Good,10.2,Both,False,No
+957,28,Male,7,5,44,8,Healthy,Low,4,Excellent,6.7,Alcohol,True,Obesity
+958,20,Male,7,5,32,8,Healthy,Moderate,4,Poor,7.6,Both,True,No
+959,22,Male,7,7,50,8,Depression,Low,3,Good,9.8,No,True,Obesity
+960,31,Male,7,9,40,8,Healthy,Low,1,Good,6.2,Smoking,True,Diabetes
+961,21,Male,9,2,30,7,Mild Anxiety,Low,7,Very Good,11.1,No,True,Obesity
+962,29,Male,8,2,23,7,Depression,Moderate,6,Fair,11.0,Both,False,Obesity
+963,23,Female,7,4,28,8,Healthy,High,5,Good,6.7,No,True,No
+964,25,Female,7,7,0,8,Mild Anxiety,Low,4,Good,5.8,Alcohol,True,No
+965,24,Female,7,6,34,7,Healthy,Moderate,3,Good,8.4,Alcohol,True,No
+966,25,Male,6,8,20,9,Healthy,Moderate,1,Excellent,6.3,Alcohol,True,No
+967,31,Male,7,3,61,8,Depression,Low,6,Very Good,4.7,Alcohol,True,No
+968,24,Male,5,1,30,8,Moderate Anxiety,High,9,Poor,9.6,Both,False,No
+969,28,Male,7,7,6,9,Healthy,Moderate,3,Good,9.4,Alcohol,True,Other Chronic Illness
+970,27,Male,7,4,29,7,Healthy,Moderate,2,Good,7.3,Alcohol,True,No
+971,30,Female,6,1,9,5,Healthy,Moderate,10,Good,4.5,No,True,Obesity
+972,34,Female,9,6,39,9,Healthy,Low,5,Good,4.5,Smoking,True,Other Chronic Illness
+973,31,Male,8,7,35,8,Healthy,Moderate,1,Good,7.2,Alcohol,True,Obesity
+974,23,Male,8,5,49,8,Healthy,Low,4,Good,6.0,Alcohol,True,No
+975,20,Male,7,5,14,9,Healthy,High,4,Excellent,6.3,No,True,No
+976,23,Male,8,5,30,9,Depression,Moderate,4,Fair,9.0,Alcohol,True,No
+977,29,Female,6,5,2,11,Healthy,Moderate,5,Very Good,8.5,No,True,No
+978,20,Male,8,3,44,8,Healthy,Low,5,Good,9.8,No,True,No
+979,27,Male,6,4,40,8,Healthy,Moderate,4,Good,5.0,Alcohol,True,Obesity
+980,29,Male,8,7,39,8,Depression,Moderate,4,Very Good,6.3,No,True,No
+981,25,Male,6,6,30,7,Healthy,Moderate,3,Good,8.5,No,True,Hypertension
+982,31,Female,8,6,38,8,Healthy,Moderate,5,Good,7.9,Alcohol,True,Other Chronic Illness
+983,21,Male,9,4,62,7,Healthy,Moderate,6,Good,10.1,No,True,No
+984,21,Male,6,5,24,10,Moderate Anxiety,High,3,Good,7.8,No,True,No
+985,31,Female,7,1,32,8,Healthy,Moderate,9,Very Good,10.7,No,True,Obesity
+986,27,Female,9,6,8,8,Depression,High,3,Very Good,8.1,Alcohol,True,No
+987,30,Female,7,8,12,8,Depression,High,1,Fair,9.1,Alcohol,True,Diabetes
+988,26,Male,8,3,31,6,Severe Anxiety,Moderate,7,Fair,6.4,Alcohol,True,No
+989,23,Male,7,4,52,5,Healthy,Low,6,Good,7.0,No,True,Obesity
+990,32,Female,7,6,24,8,Healthy,Moderate,4,Fair,8.8,No,True,No
+991,32,Female,6,8,25,6,Healthy,High,3,Good,10.2,No,True,No
+992,30,Female,6,5,21,8,Depression,Low,5,Fair,8.5,Alcohol,True,Hypertension
+993,24,Female,8,4,19,10,Healthy,Moderate,4,Good,6.8,Both,True,No
+994,29,Female,7,2,35,10,Healthy,High,7,Poor,9.8,No,True,No
+995,25,Female,7,6,0,8,Mild Anxiety,Moderate,6,Good,2.6,No,True,No
+996,21,Male,7,10,55,7,Healthy,Moderate,1,Good,4.2,No,True,No
+997,34,Male,7,6,16,10,Healthy,Low,6,Good,8.4,Alcohol,True,Hypertension
+998,22,Male,8,5,44,10,Healthy,Low,6,Excellent,7.0,Alcohol,True,Hypertension
+999,34,Female,9,6,4,7,Healthy,Moderate,4,Very Good,8.2,Alcohol,True,Hypertension
+1000,26,Female,7,5,43,9,Depression,Low,5,Good,7.1,Smoking,True,Obesity

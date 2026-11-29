@@ -1,0 +1,53 @@
+<header class="container-fluid shadow-lg">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+
+          <a href="{{ url_for('home') }}" class="navbar-brand d-flex align-items-center">
+            <img src="{{ url_for('static', path='../static/image/logo4.svg') }}" alt="Youth Health logo" height="70">
+            <div class="logotext ms-2">
+              <h2>Youth Health</h2>
+              <p>Prediction System</p>
+            </div>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#MobileMenu" aria-controls="MobileMenu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a href="{{ url_for('home') }}" class="nav-link{% if active == 'home' %} active{% endif %}">Home</a></li>
+              <li class="nav-item"><a href="{{ url_for('prediction_page') }}" class="nav-link{% if active == 'prediction' %} active{% endif %}">Prediction</a></li>
+              <li class="nav-item"><a href="{{ url_for('wellness') }}" class="nav-link{% if active == 'wellness' %} active{% endif %}">Wellness</a></li>
+              <li class="nav-item"><a href="{{ url_for('about') }}" class="nav-link{% if active == 'about' %} active{% endif %}">About</a></li>
+            </ul>
+          </div>
+
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="offcanvas offcanvas-start offcanvas-green" tabindex="-1" id="MobileMenu" aria-labelledby="offcanvasLabel">
+  <div class="offcanvas-header">
+    <div class="d-flex align-items-center">
+      <img src="{{ url_for('static', path='../static/image/logo4.svg') }}" alt="logo" height="45">
+      <div class="ms-2">
+        <h5 class="offcanvas-title mb-0" id="offcanvasLabel">Youth Health</h5>
+        <small class="sub">Prediction System</small>
+      </div>
+    </div>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="navbar-nav">
+      <li class="nav-item"><a href="{{ url_for('home') }}" class="nav-link">Home</a></li>
+      <li class="nav-item"><a href="{{ url_for('prediction_page') }}" class="nav-link">Prediction</a></li>
+      <li class="nav-item"><a href="{{ url_for('wellness') }}" class="nav-link">Wellness</a></li>
+      <li class="nav-item"><a href="{{ url_for('about') }}" class="nav-link">About</a></li>
+    </ul>
+  </div>
+</div>

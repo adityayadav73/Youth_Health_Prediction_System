@@ -1,0 +1,148 @@
+{% extends "base.html" %}
+
+{% block title %}Youth Health Prediction System{% endblock %}
+
+{% block head %}
+  <link rel="stylesheet" href="{{ url_for('static', path='css/from.css') }}">
+{% endblock %}
+
+{% block body_class %}predict-body{% endblock %}
+
+{% block content %}
+<main class="predict-wrap">
+
+  <section class="predict-intro">
+    <h1>START YOUR PREDICTION</h1>
+    <p>Answer 3 quick questions about your daily habits.</p>
+  </section>
+
+  <!-- Form -->
+  <section class="card">
+    <form id="predictForm" novalidate>
+      <div class="field-grid">
+
+        <div class="field">
+          <label for="screen">Screen time per day (hours)</label>
+          <input id="screen" type="number" min="0" max="24" step="0.1" placeholder="e.g. 6" required>
+          <small>Phone, laptop and TV together</small>
+        </div>
+
+        <div class="field">
+          <label for="short">Short-video apps per day (hours)</label>
+          <input id="short" type="number" min="0" max="24" step="0.1" placeholder="e.g. 2" required>
+          <small>Reels, Shorts and similar. Cannot be more than screen time</small>
+        </div>
+
+        <div class="field">
+          <label for="sleep">Sleep per day (hours)</label>
+          <input id="sleep" type="number" min="1" max="14" step="0.1" placeholder="e.g. 7" required>
+          <small>Your average night sleep</small>
+        </div>
+
+      </div>
+
+      <div class="btn-row">
+        <button type="submit" class="predict-btn" id="predictBtn">PREDICT MY STRESS LEVEL</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Error message -->
+  <div class="alert alert-danger d-none" id="errorBox" role="alert"></div>
+
+  <!-- Result (pehle chhupa hua, button dabane par dikhega) -->
+  <section class="card result d-none" id="resultCard" aria-live="polite">
+    <h2>Your stress level</h2>
+    <p class="score" id="resultScore"></p>
+    <p id="resultLevel"></p>
+
+    <div class="levels">
+      <div class="level low" data-level="Low">Low<br>1 to 3</div>
+      <div class="level mid" data-level="Medium">Medium<br>4 to 6</div>
+      <div class="level high" data-level="High">High<br>7 to 10</div>
+    </div>
+
+    <h3>Tips for you</h3>
+    <ol class="tips" id="tipsList"></ol>
+  </section>
+
+  <p class="disclaimer">
+    This tool is for awareness only. It is not a medical diagnosis or a doctor's advice.
+    If you feel stressed for a long time, talk to a trusted person, a counsellor or a doctor.
+  </p>
+
+</main>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const form = document.getElementById('predictForm');
+  const btn = document.getElementById('predictBtn');
+  const errorBox = document.getElementById('errorBox');
+  const resultCard = document.getElementById('resultCard');
+  const levelColors = { Low: '#1c5a30', Medium: '#7a4310', High: '#7a1f1f' };
+
+  function showError(message) {
+    errorBox.textContent = message;
+    errorBox.classList.remove('d-none');
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();               // page reload rokta hai
+    errorBox.classList.add('d-none');
+    if (!form.reportValidity()) return;
+
+    btn.disabled = true;
+    btn.textContent = 'PREDICTING...';
+
+    try {
+      const res = await fetch('/predict', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          screen_time_hours: parseFloat(document.getElementById('screen').value),
+          hours_on_short_video: parseFloat(document.getElementById('short').value),
+          sleep_hours: parseFloat(document.getElementById('sleep').value)
+        })
+      });
+      const data = await res.json();
+
+      if (!res.ok) {
+        let message = 'Something went wrong. Please try again.';
+        if (res.status === 422 && Array.isArray(data.detail)) {
+          message = data.detail[0].msg.replace('Value error, ', '');
+        } else if (typeof data.detail === 'string') {
+          message = data.detail;
+        }
+        showError(message);
+        return;
+      }
+
+      const scoreEl = document.getElementById('resultScore');
+      scoreEl.innerHTML = data.score.toFixed(1) + ' <span>/ 10</span>';
+      scoreEl.style.color = levelColors[data.level];
+      document.getElementById('resultLevel').textContent = data.level + ' stress';
+
+      document.querySelectorAll('.level').forEach((box) => {
+        box.classList.toggle('active', box.dataset.level === data.level);
+      });
+
+      const tipsList = document.getElementById('tipsList');
+      tipsList.innerHTML = '';
+      data.tips.forEach((tip) => {
+        const li = document.createElement('li');
+        li.textContent = tip;
+        tipsList.appendChild(li);
+      });
+
+      resultCard.classList.remove('d-none');
+      resultCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch (err) {
+      showError('Could not reach the server. Please try again.');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'PREDICT MY STRESS LEVEL';
+    }
+  });
+</script>
+{% endblock %}
