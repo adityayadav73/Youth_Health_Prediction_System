@@ -47,3 +47,73 @@
 .welcome{
     text-align: center;
 }
+
+
+
+.Qan {
+  max-width: 900px;
+  margin: 36px auto 24px;
+  padding: 0 16px;
+}
+
+.Qan h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.accordion {
+  max-width: 900px;
+  margin: 0 auto 32px;
+  padding: 0 16px;
+}
+
+.accordion-item {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px !important;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.accordion-button {
+  font-weight: 600;
+  color: #1e293b;
+  background-color: #f8fafc;
+}
+
+.accordion-button:not(.collapsed) {
+  color: #0f4c75;
+  background-color: #e0f2fe;
+  box-shadow: none;
+}
+
+.accordion-body {
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: #334155;
+  background-color: #ffffff;
+}
+
+
+.card {
+  max-width: 900px;
+  margin: 24px auto 40px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.card-body {
+  padding: 16px 20px;
+}
+
+.blockquote-footer {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: #475569;
+}

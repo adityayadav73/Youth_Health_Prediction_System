@@ -1,3 +1,51 @@
+@media (max-width: 991.98px) {
+  header .navbar {
+    flex-wrap: nowrap !important;   /* बटन नीचे की पंक्ति में न जाए */
+    align-items: center;
+  }
+
+  header .navbar-brand {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    margin-right: 8px;
+  }
+
+  header .navbar-brand img {
+    height: 48px;                   /* लोगो छोटा */
+    width: auto;
+    flex: 0 0 auto;
+  }
+
+  header .logotext { min-width: 0; margin-left: 8px; }
+
+  header .logotext h2 {
+    font-size: clamp(1.05rem, 5vw, 1.5rem);
+    line-height: 1.1;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  header .logotext p {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  header .navbar-toggler {
+    flex: 0 0 auto;
+    margin-left: auto;              /* बटन हमेशा दाईं तरफ़ */
+  }
+}
+
+/* बहुत छोटे फ़ोन (340px से कम) पर नीचे वाली लाइन छिपा दें */
+@media (max-width: 340px) {
+  header .logotext p { display: none; }
+}
+
+
 /* Mobile */
 @media (max-width: 600px) {
   .predict-wrap { padding: 32px 16px 40px; }
@@ -22,3 +70,35 @@
     width: 100%;
   }
 }
+
+@media (max-width:600px){
+  .wellness-banner{
+    min-height: 180px;
+    max-height: 240px;
+  }
+  .wellness-banner-img{
+    height: 180px;
+    width: 100%;
+    object-fit: contain;
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .featured-story-card .card-body {
+    padding: 18px 16px;
+  }
+
+  .featured-story-card .story-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .featured-story-card .blog-img {
+    width: 100%;
+    max-width: 340px;
+    height: 190px;
+  }
+}
+
